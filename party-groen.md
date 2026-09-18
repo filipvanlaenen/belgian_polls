@@ -10,7 +10,8 @@ Last result: **4.6%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 4.3% | 3.8–4.7% | 3.6–4.8% | 3.5–4.9% | 3.3–4.9% |
+| N/A | [Poll Average](average.html) | 3.8% | 3.3–4.3% | 3.1–4.4% | 3.0–4.5% | 2.8–4.5% |
+| [8–15 September 2026](2026-09-15-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 3.9% | 3.3–4.3% | 3.1–4.4% | 3.0–4.5% | 2.8–4.5% |
 | [1–9 June 2026](2026-06-09-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 4.4% | 3.7–4.9% | 3.6–4.9% | 3.5–5.0% | 3.2–5.1% |
 | [9 March–5 April 2026](2026-04-05-BpactandUniversiteitAntwerpenULB.html) | Bpact and Universiteit Antwerpen & ULB <br> De Standaard, RTBF and VRT | 4.3% | 3.8–4.6% | 3.7–4.7% | 3.6–4.7% | 3.4–4.7% |
 | [2–9 March 2026](2026-03-09-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 4.8% | 4.2–5.3% | 4.0–5.4% | 3.8–5.4% | 3.6–5.5% |
@@ -28,11 +29,11 @@ The following table shows the probability mass function per percentage block of 
 
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
-| 1.5–2.5% | 0% | 100% |  |
-| 2.5–3.5% | 3% | 100% |  |
-| 3.5–4.5% | 75% | 97% | Median |
-| 4.5–5.5% | 33% | 23% | Last Result |
-| 5.5–6.5% | 0.9% | 0% |  |
+| 1.5–2.5% | 0.1% | 100% |  |
+| 2.5–3.5% | 25% | 99.9% |  |
+| 3.5–4.5% | 75% | 75% | Median |
+| 4.5–5.5% | 11% | 0% | Last Result |
+| 5.5–6.5% | 0.1% | 0% |  |
 
 
 ## Seats
@@ -43,7 +44,8 @@ Last result: **6** seats (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 5 | 3–6 | 3–6 | 3–6 | 3–6 |
+| N/A | [Poll Average](average.html) | 4 | 3–6 | 3–6 | 3–6 | 1–6 |
+| [8–15 September 2026](2026-09-15-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 4 | 3–6 | 3–6 | 3–6 | 1–6 |
 | [1–9 June 2026](2026-06-09-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 5 | 3–6 | 3–6 | 3–6 | 3–7 |
 | [9 March–5 April 2026](2026-04-05-BpactandUniversiteitAntwerpenULB.html) | Bpact and Universiteit Antwerpen & ULB <br> De Standaard, RTBF and VRT | 5 | 4–6 | 3–6 | 3–6 | 3–6 |
 | [2–9 March 2026](2026-03-09-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 6 | 4–6 | 4–6 | 3–7 | 3–9 |
@@ -63,14 +65,12 @@ The following table shows the probability mass function per seat for the [poll a
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 1 | 0.1% | 100% |  |
-| 2 | 0.1% | 99.9% |  |
-| 3 | 13% | 99.8% |  |
-| 4 | 32% | 87% |  |
-| 5 | 11% | 55% | Median |
-| 6 | 44% | 45% | Last Result |
-| 7 | 0.2% | 0.3% |  |
-| 8 | 0.1% | 0.1% |  |
-| 9 | 0% | 0% |  |
+| 1 | 1.1% | 100% |  |
+| 2 | 1.0% | 98.9% |  |
+| 3 | 38% | 98% |  |
+| 4 | 37% | 59% | Median |
+| 5 | 8% | 22% |  |
+| 6 | 14% | 14% | Last Result |
+| 7 | 0% | 0% |  |
 
 
