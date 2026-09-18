@@ -9,9 +9,8 @@ The table below lists the polls on which the average is based. They are the most
 | Period     | Polling firm/Commissioner(s) | N-VA | VB | MR | PVDA | PTB | VOORUIT | PS | CD&V | LE | ANDERS | GROEN | ECOLO | DÉFI | CN | TFA |
 |:----------:|:----------------------------:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
 | 9 June 2024 | General Election | 16.7% <br> 24 | 13.8% <br> 20 | 10.3% <br> 20 | 5.1% <br> 7 | 4.8% <br> 8 | 8.1% <br> 13 | 8.0% <br> 16 | 8.0% <br> 11 | 6.8% <br> 14 | 5.4% <br> 7 | 4.6% <br> 6 | 2.9% <br> 3 | 1.2% <br> 1 | 0.9% <br> 0 | 0.4% <br> 0 |
-| N/A | Poll Average | 12–14% <br> 19–31 | 12–14% <br> 19–29 | 6–7% <br> 11–15 | 5–7% <br> 7–11 | 6–7% <br> 11–16 | 7–9% <br> 9–14 | 8–9% <br> 16–21 | 6–8% <br> 9–13 | 6% <br> 10–15 | 3–5% <br> 2–7 | 4–5% <br> 3–6 | 2% <br> 2–6 | 1% <br> 0–1 | 1% <br> 0 | 0% <br> 0 |
-| [1–9 June 2026](2026-06-09-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 12–13% <br> 18–25 | 14–16% <br> 23–30 | 6–7% <br> 11–15 | 5–7% <br> 7–11 | 6% <br> 11–15 | 7–9% <br> 9–14 | 9–10% <br> 17–21 | 7–9% <br> 10–13 | 6% <br> 10–15 | 3–5% <br> 2–7 | 4–5% <br> 3–6 | 3% <br> 3–7 | 1% <br> 0–1 | 1% <br> 0 | 0% <br> 0 |
-| [9 March–5 April 2026](2026-04-05-BpactandUniversiteitAntwerpenULB.html) | Bpact and Universiteit Antwerpen & ULB <br> De Standaard, RTBF and VRT | 16–17% <br> 25–31 | 12–13% <br> 19–24 | 7% <br> 12–15 | 6–7% <br> 8–11 | 7% <br> 14–17 | 7–8% <br> 9–13 | 8% <br> 16–19 | 6–8% <br> 9–12 | 6% <br> 11–14 | 3–4% <br> 2–4 | 4–5% <br> 3–6 | 2% <br> 2–4 | 1% <br> 0–1 | 1% <br> 0 | N/A <br> N/A |
+| N/A | Poll Average | 12–14% <br> 20–25 | 15–17% <br> 24–30 | 6–7% <br> 11–15 | 5–7% <br> 7–11 | 6–7% <br> 12–16 | 7–9% <br> 9–14 | 9–10% <br> 18–21 | 7–9% <br> 10–14 | 5–6% <br> 10–12 | 3–4% <br> 2–5 | 3–4% <br> 3–6 | 3% <br> 3–7 | 1% <br> 0–1 | 1% <br> 0 | 0% <br> 0 |
+| [8–15 September 2026](2026-09-15-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 12–14% <br> 20–25 | 15–17% <br> 24–30 | 6–7% <br> 11–15 | 5–7% <br> 7–11 | 6–7% <br> 12–16 | 7–9% <br> 9–14 | 9–10% <br> 18–21 | 7–9% <br> 10–14 | 5–6% <br> 10–12 | 3–4% <br> 2–5 | 3–4% <br> 3–6 | 3% <br> 3–7 | 1% <br> 0–1 | 1% <br> 0 | 0% <br> 0 |
 | 9 June 2024 | General Election | 16.7% <br> 24 | 13.8% <br> 20 | 10.3% <br> 20 | 5.1% <br> 7 | 4.8% <br> 8 | 8.1% <br> 13 | 8.0% <br> 16 | 8.0% <br> 11 | 6.8% <br> 14 | 5.4% <br> 7 | 4.6% <br> 6 | 2.9% <br> 3 | 1.2% <br> 1 | 0.9% <br> 0 | 0.4% <br> 0 |
 
 Only polls for which at least the sample size has been published are included in the table above.
@@ -45,21 +44,21 @@ Only polls for which at least the sample size has been published are included in
 
 | Party | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| <a href="#nieuw-vlaamse-alliantie">Nieuw-Vlaamse Alliantie</a> | 16.7% | 13.4% | 12.7–13.7% |12.5–13.7% | 12.3–13.8% | 11.9–13.8% |
-| <a href="#vlaams-belang">Vlaams Belang</a> | 13.8% | 13.3% | 12.8–13.5% |12.7–13.6% | 12.5–13.6% | 12.3–13.6% |
-| <a href="#mouvement-réformateur">Mouvement Réformateur</a> | 10.3% | 6.7% | 6.4–6.8% |6.3–6.8% | 6.2–6.8% | 6.0–6.8% |
-| <a href="#vooruit">Vooruit</a> | 8.1% | 7.7% | 7.0–8.3% |6.9–8.5% | 6.7–8.6% | 6.4–8.6% |
-| <a href="#parti-socialiste">Parti Socialiste</a> | 8.0% | 8.5% | 8.3–8.7% |8.2–8.7% | 8.2–8.7% | 8.0–8.7% |
-| <a href="#christen-democratisch-en-vlaams">Christen-Democratisch en Vlaams</a> | 8.0% | 7.5% | 6.9–8.2% |6.7–8.3% | 6.5–8.4% | 6.3–8.4% |
-| <a href="#les-engagés">Les Engagés</a> | 6.8% | 6.1% | 5.9–6.2% |5.9–6.2% | 5.8–6.2% | 5.6–6.3% |
-| <a href="#anders">Anders</a> | 5.4% | 4.0% | 3.5–4.5% |3.4–4.6% | 3.3–4.7% | 3.1–4.8% |
-| <a href="#partij-van-de-arbeid-van-belgië">Partij van de Arbeid van België</a> | 5.1% | 6.6% | 5.8–7.1% |5.5–7.2% | 5.4–7.3% | 5.0–7.3% |
-| <a href="#parti-du-travail-de-belgique">Parti du Travail de Belgique</a> | 4.8% | 6.5% | 6.2–6.6% |6.2–6.7% | 6.1–6.7% | 5.9–6.7% |
-| <a href="#groen">Groen</a> | 4.6% | 4.3% | 3.8–4.7% |3.6–4.8% | 3.5–4.9% | 3.3–4.9% |
-| <a href="#ecolo">Ecolo</a> | 2.9% | 2.4% | 2.3–2.5% |2.3–2.5% | 2.2–2.5% | 2.2–2.5% |
-| <a href="#défi">DéFI</a> | 1.2% | 1.0% | 0.9–1.0% |0.8–1.0% | 0.8–1.0% | 0.7–1.0% |
-| <a href="#chez-nous">Chez Nous</a> | 0.9% | 0.9% | 0.7–1.0% |0.7–1.0% | 0.6–1.0% | 0.6–1.0% |
-| <a href="#team-fouad-ahidar">Team Fouad Ahidar</a> | 0.4% | 0.1% | 0.1% |0.1% | 0.1% | 0.1% |
+| <a href="#nieuw-vlaamse-alliantie">Nieuw-Vlaamse Alliantie</a> | 16.7% | 13.5% | 12.9–13.7% |12.7–13.8% | 12.5–13.8% | 12.1–13.8% |
+| <a href="#vlaams-belang">Vlaams Belang</a> | 13.8% | 16.3% | 15.7–16.5% |15.4–16.6% | 15.2–16.6% | 14.8–16.6% |
+| <a href="#mouvement-réformateur">Mouvement Réformateur</a> | 10.3% | 6.6% | 6.4–6.7% |6.3–6.8% | 6.2–6.8% | 6.0–6.8% |
+| <a href="#vooruit">Vooruit</a> | 8.1% | 8.0% | 7.2–8.7% |7.0–8.8% | 6.8–8.8% | 6.4–8.9% |
+| <a href="#parti-socialiste">Parti Socialiste</a> | 8.0% | 9.6% | 9.4–9.8% |9.3–9.8% | 9.2–9.8% | 9.0–9.8% |
+| <a href="#christen-democratisch-en-vlaams">Christen-Democratisch en Vlaams</a> | 8.0% | 8.2% | 7.4–8.9% |7.2–9.0% | 7.0–9.1% | 6.7–9.2% |
+| <a href="#les-engagés">Les Engagés</a> | 6.8% | 5.4% | 5.2–5.5% |5.1–5.5% | 5.0–5.5% | 4.9–5.5% |
+| <a href="#anders">Anders</a> | 5.4% | 3.8% | 3.2–4.3% |3.1–4.4% | 3.0–4.4% | 2.7–4.5% |
+| <a href="#partij-van-de-arbeid-van-belgië">Partij van de Arbeid van België</a> | 5.1% | 6.2% | 5.5–6.8% |5.3–6.9% | 5.1–7.0% | 4.8–7.0% |
+| <a href="#parti-du-travail-de-belgique">Parti du Travail de Belgique</a> | 4.8% | 6.8% | 6.5–6.9% |6.4–6.9% | 6.4–6.9% | 6.2–6.9% |
+| <a href="#groen">Groen</a> | 4.6% | 3.8% | 3.3–4.3% |3.1–4.4% | 3.0–4.5% | 2.8–4.5% |
+| <a href="#ecolo">Ecolo</a> | 2.9% | 3.2% | 3.0–3.3% |3.0–3.3% | 2.9–3.3% | 2.8–3.3% |
+| <a href="#défi">DéFI</a> | 1.2% | 0.9% | 0.8–0.9% |0.8–0.9% | 0.7–0.9% | 0.7–0.9% |
+| <a href="#chez-nous">Chez Nous</a> | 0.9% | 0.8% | 0.7–0.9% |0.6–0.9% | 0.6–1.0% | 0.5–1.0% |
+| <a href="#team-fouad-ahidar">Team Fouad Ahidar</a> | 0.4% | 0.1% | 0.1% |0.0–0.1% | 0.0–0.1% | 0.0–0.1% |
 
 ### Nieuw-Vlaamse Alliantie
 
@@ -67,17 +66,14 @@ Only polls for which at least the sample size has been published are included in
 
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
-| 9.5–10.5% | 0% | 100% |  |
-| 10.5–11.5% | 0.1% | 100% |  |
-| 11.5–12.5% | 6% | 99.9% |  |
-| 12.5–13.5% | 63% | 94% | Median |
-| 13.5–14.5% | 100% | 32% |  |
+| 10.5–11.5% | 0% | 100% |  |
+| 11.5–12.5% | 3% | 100% |  |
+| 12.5–13.5% | 56% | 97% | Median |
+| 13.5–14.5% | 100% | 42% |  |
 | 14.5–15.5% | 100% | 0% |  |
-| 15.5–16.5% | 28% | 0% |  |
-| 16.5–17.5% | 97% | 0% | Last Result |
-| 17.5–18.5% | 100% | 0% |  |
-| 18.5–19.5% | 60% | 0% |  |
-| 19.5–20.5% | 2% | 0% |  |
+| 15.5–16.5% | 100% | 0% |  |
+| 16.5–17.5% | 11% | 0% | Last Result |
+| 17.5–18.5% | 0.4% | 0% |  |
 
 ### Vlaams Belang
 
@@ -85,16 +81,15 @@ Only polls for which at least the sample size has been published are included in
 
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
-| 10.5–11.5% | 0% | 100% |  |
-| 11.5–12.5% | 3% | 100% |  |
-| 12.5–13.5% | 88% | 97% | Median |
-| 13.5–14.5% | 100% | 10% | Last Result |
-| 14.5–15.5% | 87% | 0% |  |
-| 15.5–16.5% | 100% | 0% |  |
-| 16.5–17.5% | 100% | 0% |  |
-| 17.5–18.5% | 65% | 0% |  |
-| 18.5–19.5% | 9% | 0% |  |
-| 19.5–20.5% | 0.4% | 0% |  |
+| 12.5–13.5% | 0% | 100% |  |
+| 13.5–14.5% | 0.1% | 100% | Last Result |
+| 14.5–15.5% | 7% | 99.9% |  |
+| 15.5–16.5% | 84% | 93% | Median |
+| 16.5–17.5% | 100% | 9% |  |
+| 17.5–18.5% | 100% | 0% |  |
+| 18.5–19.5% | 93% | 0% |  |
+| 19.5–20.5% | 11% | 0% |  |
+| 20.5–21.5% | 0.4% | 0% |  |
 
 ### Mouvement Réformateur
 
@@ -103,10 +98,10 @@ Only polls for which at least the sample size has been published are included in
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
 | 4.5–5.5% | 0% | 100% |  |
-| 5.5–6.5% | 29% | 100% |  |
-| 6.5–7.5% | 100% | 71% | Median |
+| 5.5–6.5% | 31% | 100% |  |
+| 6.5–7.5% | 100% | 69% | Median |
 | 7.5–8.5% | 100% | 0% |  |
-| 8.5–9.5% | 0.5% | 0% |  |
+| 8.5–9.5% | 2% | 0% |  |
 | 9.5–10.5% | 0% | 0% | Last Result |
 
 ### Vooruit
@@ -116,11 +111,11 @@ Only polls for which at least the sample size has been published are included in
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
 | 4.5–5.5% | 0% | 100% |  |
-| 5.5–6.5% | 1.1% | 100% |  |
-| 6.5–7.5% | 39% | 98.9% |  |
-| 7.5–8.5% | 58% | 60% | Last Result, Median |
-| 8.5–9.5% | 13% | 3% |  |
-| 9.5–10.5% | 0.9% | 0% |  |
+| 5.5–6.5% | 0.8% | 100% |  |
+| 6.5–7.5% | 23% | 99.2% |  |
+| 7.5–8.5% | 61% | 76% | Last Result, Median |
+| 8.5–9.5% | 24% | 15% |  |
+| 9.5–10.5% | 2% | 0% |  |
 
 ### Parti Socialiste
 
@@ -128,12 +123,11 @@ Only polls for which at least the sample size has been published are included in
 
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
-| 6.5–7.5% | 0% | 100% |  |
-| 7.5–8.5% | 50% | 100% | Last Result |
-| 8.5–9.5% | 100% | 50% | Median |
-| 9.5–10.5% | 100% | 0% |  |
+| 7.5–8.5% | 0% | 100% | Last Result |
+| 8.5–9.5% | 30% | 100% |  |
+| 9.5–10.5% | 100% | 70% | Median |
 | 10.5–11.5% | 100% | 0% |  |
-| 11.5–12.5% | 1.4% | 0% |  |
+| 11.5–12.5% | 9% | 0% |  |
 
 ### Christen-Democratisch en Vlaams
 
@@ -142,11 +136,11 @@ Only polls for which at least the sample size has been published are included in
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
 | 4.5–5.5% | 0% | 100% |  |
-| 5.5–6.5% | 3% | 100% |  |
-| 6.5–7.5% | 51% | 97% |  |
-| 7.5–8.5% | 48% | 46% | Last Result, Median |
-| 8.5–9.5% | 9% | 0% |  |
-| 9.5–10.5% | 0.4% | 0% |  |
+| 5.5–6.5% | 0.3% | 100% |  |
+| 6.5–7.5% | 13% | 99.7% |  |
+| 7.5–8.5% | 58% | 87% | Last Result, Median |
+| 8.5–9.5% | 36% | 29% |  |
+| 9.5–10.5% | 4% | 0% |  |
 
 ### Les Engagés
 
@@ -155,10 +149,10 @@ Only polls for which at least the sample size has been published are included in
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
 | 3.5–4.5% | 0% | 100% |  |
-| 4.5–5.5% | 0.2% | 100% |  |
-| 5.5–6.5% | 100% | 99.8% | Median |
+| 4.5–5.5% | 100% | 100% | Median |
+| 5.5–6.5% | 100% | 0% |  |
 | 6.5–7.5% | 100% | 0% | Last Result |
-| 7.5–8.5% | 24% | 0% |  |
+| 7.5–8.5% | 0.1% | 0% |  |
 
 ### Anders
 
@@ -166,11 +160,10 @@ Only polls for which at least the sample size has been published are included in
 
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
-| 1.5–2.5% | 0% | 100% |  |
-| 2.5–3.5% | 13% | 100% |  |
-| 3.5–4.5% | 78% | 87% | Median |
-| 4.5–5.5% | 19% | 9% | Last Result |
-| 5.5–6.5% | 0.7% | 0% |  |
+| 1.5–2.5% | 0.1% | 100% |  |
+| 2.5–3.5% | 30% | 99.9% |  |
+| 3.5–4.5% | 73% | 70% | Median |
+| 4.5–5.5% | 8% | 0% | Last Result |
 
 ### Partij van de Arbeid van België
 
@@ -178,11 +171,11 @@ Only polls for which at least the sample size has been published are included in
 
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
-| 3.5–4.5% | 0% | 100% |  |
-| 4.5–5.5% | 5% | 100% | Last Result |
-| 5.5–6.5% | 43% | 95% |  |
-| 6.5–7.5% | 59% | 52% | Median |
-| 7.5–8.5% | 5% | 0% |  |
+| 3.5–4.5% | 0.1% | 100% |  |
+| 4.5–5.5% | 12% | 99.9% | Last Result |
+| 5.5–6.5% | 64% | 88% | Median |
+| 6.5–7.5% | 34% | 24% |  |
+| 7.5–8.5% | 2% | 0% |  |
 
 ### Parti du Travail de Belgique
 
@@ -191,10 +184,10 @@ Only polls for which at least the sample size has been published are included in
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
 | 4.5–5.5% | 0% | 100% | Last Result |
-| 5.5–6.5% | 60% | 100% |  |
-| 6.5–7.5% | 100% | 40% | Median |
+| 5.5–6.5% | 12% | 100% |  |
+| 6.5–7.5% | 100% | 88% | Median |
 | 7.5–8.5% | 100% | 0% |  |
-| 8.5–9.5% | 3% | 0% |  |
+| 8.5–9.5% | 4% | 0% |  |
 
 ### Groen
 
@@ -202,11 +195,11 @@ Only polls for which at least the sample size has been published are included in
 
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
-| 1.5–2.5% | 0% | 100% |  |
-| 2.5–3.5% | 3% | 100% |  |
-| 3.5–4.5% | 75% | 97% | Median |
-| 4.5–5.5% | 33% | 23% | Last Result |
-| 5.5–6.5% | 0.9% | 0% |  |
+| 1.5–2.5% | 0.1% | 100% |  |
+| 2.5–3.5% | 25% | 99.9% |  |
+| 3.5–4.5% | 75% | 75% | Median |
+| 4.5–5.5% | 11% | 0% | Last Result |
+| 5.5–6.5% | 0.1% | 0% |  |
 
 ### Ecolo
 
@@ -214,10 +207,10 @@ Only polls for which at least the sample size has been published are included in
 
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
-| 0.5–1.5% | 0% | 100% |  |
-| 1.5–2.5% | 100% | 100% | Median |
-| 2.5–3.5% | 100% | 0% | Last Result |
+| 1.5–2.5% | 0% | 100% |  |
+| 2.5–3.5% | 100% | 100% | Last Result, Median |
 | 3.5–4.5% | 100% | 0% |  |
+| 4.5–5.5% | 4% | 0% |  |
 
 ### DéFI
 
@@ -227,7 +220,7 @@ Only polls for which at least the sample size has been published are included in
 |:-----------------:|:-----------:|:-----------:|:-------------:|
 | 0.0–0.5% | 0% | 100% |  |
 | 0.5–1.5% | 100% | 100% | Last Result, Median |
-| 1.5–2.5% | 28% | 0% |  |
+| 1.5–2.5% | 13% | 0% |  |
 
 ### Chez Nous
 
@@ -235,8 +228,8 @@ Only polls for which at least the sample size has been published are included in
 
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
-| 0.0–0.5% | 0.3% | 100% |  |
-| 0.5–1.5% | 100% | 99.7% | Last Result, Median |
+| 0.0–0.5% | 0.5% | 100% |  |
+| 0.5–1.5% | 100% | 99.5% | Last Result, Median |
 | 1.5–2.5% | 0.1% | 0% |  |
 
 ### Team Fouad Ahidar
@@ -259,18 +252,18 @@ Only polls for which at least the sample size has been published are included in
 
 | Party | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| <a href="#nieuw-vlaamse-alliantie">Nieuw-Vlaamse Alliantie</a> | 24 | 25 | 21–30 |20–30 | 19–31 | 18–31 |
-| <a href="#vlaams-belang">Vlaams Belang</a> | 20 | 23 | 20–27 |19–28 | 19–29 | 18–30 |
-| <a href="#mouvement-réformateur">Mouvement Réformateur</a> | 20 | 13 | 12–15 |12–15 | 11–15 | 11–16 |
-| <a href="#vooruit">Vooruit</a> | 13 | 10 | 9–13 |9–13 | 9–14 | 9–14 |
-| <a href="#parti-socialiste">Parti Socialiste</a> | 16 | 18 | 17–20 |17–20 | 16–21 | 16–21 |
-| <a href="#christen-democratisch-en-vlaams">Christen-Democratisch en Vlaams</a> | 11 | 10 | 10–12 |10–13 | 9–13 | 8–14 |
-| <a href="#les-engagés">Les Engagés</a> | 14 | 12 | 11–14 |10–15 | 10–15 | 10–15 |
-| <a href="#anders">Anders</a> | 7 | 4 | 3–5 |2–7 | 2–7 | 2–7 |
-| <a href="#partij-van-de-arbeid-van-belgië">Partij van de Arbeid van België</a> | 7 | 9 | 7–11 |7–11 | 7–11 | 6–11 |
-| <a href="#parti-du-travail-de-belgique">Parti du Travail de Belgique</a> | 8 | 14 | 12–16 |12–16 | 11–16 | 11–17 |
-| <a href="#groen">Groen</a> | 6 | 5 | 3–6 |3–6 | 3–6 | 3–6 |
-| <a href="#ecolo">Ecolo</a> | 3 | 3 | 2–5 |2–5 | 2–6 | 2–7 |
+| <a href="#nieuw-vlaamse-alliantie">Nieuw-Vlaamse Alliantie</a> | 24 | 22 | 21–24 |20–24 | 20–25 | 18–26 |
+| <a href="#vlaams-belang">Vlaams Belang</a> | 20 | 27 | 25–30 |24–30 | 24–30 | 23–31 |
+| <a href="#mouvement-réformateur">Mouvement Réformateur</a> | 20 | 13 | 12–14 |11–15 | 11–15 | 11–16 |
+| <a href="#vooruit">Vooruit</a> | 13 | 11 | 9–13 |9–13 | 9–14 | 9–14 |
+| <a href="#parti-socialiste">Parti Socialiste</a> | 16 | 19 | 18–21 |18–21 | 18–21 | 17–22 |
+| <a href="#christen-democratisch-en-vlaams">Christen-Democratisch en Vlaams</a> | 11 | 12 | 10–13 |10–14 | 10–14 | 10–15 |
+| <a href="#les-engagés">Les Engagés</a> | 14 | 11 | 10–11 |10–12 | 10–12 | 9–14 |
+| <a href="#anders">Anders</a> | 7 | 3 | 2–4 |2–4 | 2–5 | 2–7 |
+| <a href="#partij-van-de-arbeid-van-belgië">Partij van de Arbeid van België</a> | 7 | 8 | 7–10 |7–11 | 7–11 | 5–11 |
+| <a href="#parti-du-travail-de-belgique">Parti du Travail de Belgique</a> | 8 | 14 | 12–15 |12–15 | 12–16 | 11–17 |
+| <a href="#groen">Groen</a> | 6 | 4 | 3–6 |3–6 | 3–6 | 1–6 |
+| <a href="#ecolo">Ecolo</a> | 3 | 5 | 4–7 |3–7 | 3–7 | 3–8 |
 | <a href="#défi">DéFI</a> | 1 | 1 | 0–1 |0–1 | 0–1 | 0–1 |
 | <a href="#chez-nous">Chez Nous</a> | 0 | 0 | 0 |0 | 0 | 0 |
 | <a href="#team-fouad-ahidar">Team Fouad Ahidar</a> | 0 | 0 | 0 |0 | 0 | 0 |
@@ -283,22 +276,19 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 17 | 0.4% | 100% |  |
-| 18 | 1.1% | 99.6% |  |
-| 19 | 2% | 98% |  |
-| 20 | 3% | 97% |  |
-| 21 | 13% | 94% |  |
-| 22 | 15% | 81% |  |
-| 23 | 8% | 65% |  |
-| 24 | 6% | 58% | Last Result |
-| 25 | 5% | 52% | Median |
-| 26 | 4% | 47% |  |
-| 27 | 7% | 43% |  |
-| 28 | 11% | 36% |  |
-| 29 | 11% | 25% |  |
-| 30 | 10% | 14% |  |
-| 31 | 4% | 4% |  |
-| 32 | 0% | 0% |  |
+| 17 | 0.1% | 100% |  |
+| 18 | 0.6% | 99.9% |  |
+| 19 | 1.5% | 99.3% |  |
+| 20 | 4% | 98% |  |
+| 21 | 32% | 94% |  |
+| 22 | 30% | 62% | Median |
+| 23 | 17% | 32% |  |
+| 24 | 10% | 14% | Last Result |
+| 25 | 3% | 4% |  |
+| 26 | 0.6% | 1.0% |  |
+| 27 | 0.3% | 0.3% |  |
+| 28 | 0.1% | 0.1% |  |
+| 29 | 0% | 0% |  |
 
 ### Vlaams Belang
 
@@ -308,21 +298,20 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 18 | 0.5% | 100% |  |
-| 19 | 9% | 99.5% |  |
-| 20 | 9% | 91% | Last Result |
-| 21 | 7% | 82% |  |
-| 22 | 10% | 75% |  |
-| 23 | 14% | 64% | Median |
-| 24 | 12% | 50% |  |
-| 25 | 13% | 38% |  |
-| 26 | 11% | 25% |  |
-| 27 | 6% | 14% |  |
-| 28 | 4% | 8% |  |
-| 29 | 2% | 4% |  |
-| 30 | 2% | 2% |  |
-| 31 | 0% | 0.1% |  |
-| 32 | 0% | 0% |  |
+| 20 | 0% | 100% | Last Result |
+| 21 | 0% | 100% |  |
+| 22 | 0.1% | 100% |  |
+| 23 | 1.3% | 99.9% |  |
+| 24 | 6% | 98.6% |  |
+| 25 | 15% | 92% |  |
+| 26 | 20% | 77% |  |
+| 27 | 18% | 57% | Median |
+| 28 | 14% | 39% |  |
+| 29 | 11% | 24% |  |
+| 30 | 12% | 13% |  |
+| 31 | 0.9% | 1.1% |  |
+| 32 | 0.2% | 0.2% |  |
+| 33 | 0% | 0% |  |
 
 ### Mouvement Réformateur
 
@@ -332,15 +321,14 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 9 | 0.1% | 100% |  |
-| 10 | 0.3% | 99.9% |  |
-| 11 | 2% | 99.7% |  |
-| 12 | 18% | 97% |  |
-| 13 | 33% | 79% | Median |
-| 14 | 23% | 46% |  |
-| 15 | 22% | 24% |  |
+| 10 | 0.4% | 100% |  |
+| 11 | 5% | 99.6% |  |
+| 12 | 22% | 95% |  |
+| 13 | 30% | 73% | Median |
+| 14 | 35% | 43% |  |
+| 15 | 6% | 8% |  |
 | 16 | 2% | 2% |  |
-| 17 | 0% | 0% |  |
+| 17 | 0.2% | 0.2% |  |
 | 18 | 0% | 0% |  |
 | 19 | 0% | 0% |  |
 | 20 | 0% | 0% | Last Result |
@@ -353,14 +341,14 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 8 | 0.5% | 100% |  |
-| 9 | 27% | 99.5% |  |
-| 10 | 25% | 72% | Median |
-| 11 | 13% | 48% |  |
-| 12 | 16% | 35% |  |
-| 13 | 15% | 19% | Last Result |
-| 14 | 3% | 3% |  |
-| 15 | 0.2% | 0.2% |  |
+| 8 | 0.2% | 100% |  |
+| 9 | 24% | 99.8% |  |
+| 10 | 14% | 76% |  |
+| 11 | 15% | 62% | Median |
+| 12 | 17% | 46% |  |
+| 13 | 25% | 29% | Last Result |
+| 14 | 4% | 4% |  |
+| 15 | 0.3% | 0.3% |  |
 | 16 | 0% | 0% |  |
 
 ### Parti Socialiste
@@ -371,14 +359,13 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 15 | 0.3% | 100% |  |
-| 16 | 3% | 99.7% | Last Result |
-| 17 | 17% | 96% |  |
-| 18 | 31% | 79% | Median |
-| 19 | 28% | 48% |  |
-| 20 | 17% | 20% |  |
-| 21 | 3% | 3% |  |
-| 22 | 0% | 0.1% |  |
+| 16 | 0% | 100% | Last Result |
+| 17 | 0.9% | 100% |  |
+| 18 | 9% | 99.1% |  |
+| 19 | 46% | 90% | Median |
+| 20 | 33% | 44% |  |
+| 21 | 9% | 10% |  |
+| 22 | 1.1% | 1.1% |  |
 | 23 | 0% | 0% |  |
 
 ### Christen-Democratisch en Vlaams
@@ -389,15 +376,16 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 8 | 0.8% | 100% |  |
-| 9 | 3% | 99.2% |  |
-| 10 | 69% | 96% | Median |
-| 11 | 12% | 28% | Last Result |
-| 12 | 7% | 16% |  |
-| 13 | 7% | 8% |  |
-| 14 | 0.6% | 1.1% |  |
-| 15 | 0.4% | 0.4% |  |
-| 16 | 0% | 0% |  |
+| 8 | 0.1% | 100% |  |
+| 9 | 0.2% | 99.9% |  |
+| 10 | 27% | 99.7% |  |
+| 11 | 19% | 72% | Last Result |
+| 12 | 14% | 54% | Median |
+| 13 | 34% | 40% |  |
+| 14 | 3% | 5% |  |
+| 15 | 2% | 2% |  |
+| 16 | 0.2% | 0.2% |  |
+| 17 | 0% | 0% |  |
 
 ### Les Engagés
 
@@ -407,12 +395,14 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 10 | 5% | 100% |  |
-| 11 | 28% | 95% |  |
-| 12 | 25% | 67% | Median |
-| 13 | 24% | 42% |  |
-| 14 | 13% | 18% | Last Result |
-| 15 | 6% | 6% |  |
+| 8 | 0.1% | 100% |  |
+| 9 | 0.8% | 99.9% |  |
+| 10 | 39% | 99.1% |  |
+| 11 | 51% | 60% | Median |
+| 12 | 7% | 9% |  |
+| 13 | 1.3% | 2% |  |
+| 14 | 0.5% | 0.5% | Last Result |
+| 15 | 0.1% | 0.1% |  |
 | 16 | 0% | 0% |  |
 
 ### Anders
@@ -423,14 +413,13 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 2 | 8% | 100% |  |
-| 3 | 33% | 92% |  |
-| 4 | 45% | 59% | Median |
-| 5 | 5% | 14% |  |
-| 6 | 3% | 9% |  |
-| 7 | 6% | 6% | Last Result |
-| 8 | 0.1% | 0.1% |  |
-| 9 | 0% | 0% |  |
+| 2 | 28% | 100% |  |
+| 3 | 36% | 72% | Median |
+| 4 | 31% | 36% |  |
+| 5 | 2% | 4% |  |
+| 6 | 1.0% | 2% |  |
+| 7 | 1.3% | 1.3% | Last Result |
+| 8 | 0% | 0% |  |
 
 ### Partij van de Arbeid van België
 
@@ -440,15 +429,14 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 5 | 0.4% | 100% |  |
-| 6 | 0.4% | 99.6% |  |
-| 7 | 11% | 99.2% | Last Result |
-| 8 | 38% | 89% |  |
-| 9 | 17% | 51% | Median |
-| 10 | 12% | 33% |  |
-| 11 | 21% | 21% |  |
-| 12 | 0.1% | 0.1% |  |
-| 13 | 0% | 0% |  |
+| 5 | 0.9% | 100% |  |
+| 6 | 0.9% | 99.1% |  |
+| 7 | 19% | 98% | Last Result |
+| 8 | 47% | 79% | Median |
+| 9 | 14% | 32% |  |
+| 10 | 11% | 18% |  |
+| 11 | 7% | 7% |  |
+| 12 | 0% | 0% |  |
 
 ### Parti du Travail de Belgique
 
@@ -461,13 +449,13 @@ Only polls for which at least the sample size has been published are included in
 | 8 | 0% | 100% | Last Result |
 | 9 | 0% | 100% |  |
 | 10 | 0.1% | 100% |  |
-| 11 | 4% | 99.9% |  |
-| 12 | 16% | 96% |  |
-| 13 | 12% | 80% |  |
-| 14 | 24% | 68% | Median |
-| 15 | 29% | 44% |  |
-| 16 | 13% | 15% |  |
-| 17 | 2% | 2% |  |
+| 11 | 2% | 99.9% |  |
+| 12 | 9% | 98% |  |
+| 13 | 22% | 88% |  |
+| 14 | 41% | 66% | Median |
+| 15 | 22% | 25% |  |
+| 16 | 3% | 3% |  |
+| 17 | 0.6% | 0.6% |  |
 | 18 | 0% | 0% |  |
 
 ### Groen
@@ -478,15 +466,13 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 1 | 0.1% | 100% |  |
-| 2 | 0.1% | 99.9% |  |
-| 3 | 13% | 99.8% |  |
-| 4 | 32% | 87% |  |
-| 5 | 11% | 55% | Median |
-| 6 | 44% | 45% | Last Result |
-| 7 | 0.2% | 0.3% |  |
-| 8 | 0.1% | 0.1% |  |
-| 9 | 0% | 0% |  |
+| 1 | 1.1% | 100% |  |
+| 2 | 1.0% | 98.9% |  |
+| 3 | 38% | 98% |  |
+| 4 | 37% | 59% | Median |
+| 5 | 8% | 22% |  |
+| 6 | 14% | 14% | Last Result |
+| 7 | 0% | 0% |  |
 
 ### Ecolo
 
@@ -496,13 +482,14 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 2 | 20% | 100% |  |
-| 3 | 40% | 80% | Last Result, Median |
-| 4 | 27% | 40% |  |
-| 5 | 8% | 12% |  |
-| 6 | 3% | 4% |  |
-| 7 | 1.4% | 1.5% |  |
-| 8 | 0% | 0% |  |
+| 3 | 7% | 100% | Last Result |
+| 4 | 38% | 93% |  |
+| 5 | 22% | 55% | Median |
+| 6 | 21% | 34% |  |
+| 7 | 11% | 13% |  |
+| 8 | 2% | 2% |  |
+| 9 | 0.1% | 0.1% |  |
+| 10 | 0% | 0% |  |
 
 ### DéFI
 
@@ -512,10 +499,9 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 12% | 100% |  |
-| 1 | 88% | 88% | Last Result, Median |
-| 2 | 0.1% | 0.1% |  |
-| 3 | 0% | 0% |  |
+| 0 | 50% | 100% |  |
+| 1 | 50% | 50% | Last Result, Median |
+| 2 | 0% | 0% |  |
 
 ### Chez Nous
 
@@ -548,23 +534,23 @@ Only polls for which at least the sample size has been published are included in
 
 | Coalition | Last Result | Median | Majority? | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:---------:|:-----------:|:------:|:---------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| Vooruit – Parti Socialiste – Christen-Democratisch en Vlaams – Les Engagés – Partij van de Arbeid van België – Parti du Travail de Belgique – Groen – Ecolo | 78 | 83 | 100% | 80–87 | 79–87 | 79–88 | 77–90 |
-| Mouvement Réformateur – Vooruit – Parti Socialiste – Christen-Democratisch en Vlaams – Les Engagés – Anders – Groen – Ecolo | 90 | 77 | 68% | 73–82 | 73–83 | 72–84 | 71–86 |
-| Nieuw-Vlaamse Alliantie – Vooruit – Parti Socialiste – Christen-Democratisch en Vlaams – Les Engagés | 78 | 77 | 74% | 74–80 | 73–81 | 72–82 | 70–83 |
-| Nieuw-Vlaamse Alliantie – Mouvement Réformateur – Vooruit – Christen-Democratisch en Vlaams – Les Engagés | 82 | 72 | 18% | 67–77 | 66–77 | 65–78 | 64–80 |
-| Nieuw-Vlaamse Alliantie – Mouvement Réformateur – Vooruit – Parti Socialiste – Anders | 80 | 72 | 9% | 68–75 | 66–76 | 66–77 | 64–78 |
-| Mouvement Réformateur – Vooruit – Parti Socialiste – Christen-Democratisch en Vlaams – Les Engagés – Anders | 81 | 69 | 2% | 66–73 | 65–74 | 65–75 | 64–77 |
-| Mouvement Réformateur – Vooruit – Parti Socialiste – Christen-Democratisch en Vlaams – Anders – Groen – Ecolo | 76 | 65 | 0% | 61–70 | 60–71 | 60–72 | 59–73 |
-| Nieuw-Vlaamse Alliantie – Mouvement Réformateur – Christen-Democratisch en Vlaams – Les Engagés – Anders | 76 | 65 | 0% | 60–69 | 59–70 | 58–71 | 57–72 |
-| Vooruit – Parti Socialiste – Christen-Democratisch en Vlaams – Les Engagés – Groen – Ecolo | 63 | 60 | 0% | 56–65 | 55–66 | 55–67 | 53–68 |
-| Vooruit – Parti Socialiste – Partij van de Arbeid van België – Parti du Travail de Belgique – Groen – Ecolo | 53 | 60 | 0% | 57–64 | 57–64 | 56–65 | 55–67 |
-| Mouvement Réformateur – Parti Socialiste – Christen-Democratisch en Vlaams – Les Engagés – Anders | 68 | 58 | 0% | 56–62 | 56–63 | 55–64 | 54–65 |
-| Mouvement Réformateur – Vooruit – Parti Socialiste – Anders – Groen – Ecolo | 65 | 54 | 0% | 51–59 | 50–60 | 50–61 | 49–63 |
-| Nieuw-Vlaamse Alliantie – Mouvement Réformateur – Christen-Democratisch en Vlaams – Anders | 62 | 53 | 0% | 48–57 | 47–58 | 46–59 | 45–60 |
-| Vooruit – Parti Socialiste – Christen-Democratisch en Vlaams – Les Engagés | 54 | 52 | 0% | 49–56 | 48–57 | 48–58 | 47–59 |
-| Mouvement Réformateur – Christen-Democratisch en Vlaams – Les Engagés – Anders – Groen – Ecolo | 61 | 48 | 0% | 45–51 | 45–53 | 44–53 | 43–55 |
-| Mouvement Réformateur – Vooruit – Parti Socialiste – Anders | 56 | 46 | 0% | 44–50 | 43–51 | 42–51 | 42–53 |
-| Mouvement Réformateur – Christen-Democratisch en Vlaams – Les Engagés – Anders | 52 | 40 | 0% | 38–43 | 37–44 | 37–44 | 36–46 |
+| Vooruit – Parti Socialiste – Christen-Democratisch en Vlaams – Les Engagés – Partij van de Arbeid van België – Parti du Travail de Belgique – Groen – Ecolo | 78 | 84 | 100% | 81–87 | 80–88 | 80–88 | 78–90 |
+| Mouvement Réformateur – Vooruit – Parti Socialiste – Christen-Democratisch en Vlaams – Les Engagés – Anders – Groen – Ecolo | 90 | 78 | 89% | 75–81 | 75–82 | 74–83 | 73–84 |
+| Nieuw-Vlaamse Alliantie – Vooruit – Parti Socialiste – Christen-Democratisch en Vlaams – Les Engagés | 78 | 75 | 42% | 72–78 | 72–79 | 71–79 | 70–81 |
+| Mouvement Réformateur – Vooruit – Parti Socialiste – Christen-Democratisch en Vlaams – Les Engagés – Anders | 81 | 69 | 0.5% | 66–73 | 65–73 | 65–74 | 63–75 |
+| Nieuw-Vlaamse Alliantie – Mouvement Réformateur – Vooruit – Parti Socialiste – Anders | 80 | 69 | 0.3% | 66–72 | 65–73 | 65–73 | 64–75 |
+| Nieuw-Vlaamse Alliantie – Mouvement Réformateur – Vooruit – Christen-Democratisch en Vlaams – Les Engagés | 82 | 69 | 0.2% | 66–72 | 65–73 | 65–73 | 63–75 |
+| Mouvement Réformateur – Vooruit – Parti Socialiste – Christen-Democratisch en Vlaams – Anders – Groen – Ecolo | 76 | 68 | 0% | 65–71 | 64–71 | 63–72 | 62–74 |
+| Vooruit – Parti Socialiste – Christen-Democratisch en Vlaams – Les Engagés – Groen – Ecolo | 63 | 62 | 0% | 59–65 | 58–66 | 57–67 | 56–68 |
+| Vooruit – Parti Socialiste – Partij van de Arbeid van België – Parti du Travail de Belgique – Groen – Ecolo | 53 | 62 | 0% | 59–65 | 58–65 | 57–66 | 56–67 |
+| Nieuw-Vlaamse Alliantie – Mouvement Réformateur – Christen-Democratisch en Vlaams – Les Engagés – Anders | 76 | 61 | 0% | 58–64 | 57–64 | 57–65 | 55–67 |
+| Mouvement Réformateur – Parti Socialiste – Christen-Democratisch en Vlaams – Les Engagés – Anders | 68 | 58 | 0% | 56–61 | 55–62 | 54–62 | 53–64 |
+| Mouvement Réformateur – Vooruit – Parti Socialiste – Anders – Groen – Ecolo | 65 | 56 | 0% | 53–59 | 52–60 | 51–60 | 50–62 |
+| Vooruit – Parti Socialiste – Christen-Democratisch en Vlaams – Les Engagés | 54 | 53 | 0% | 50–56 | 49–57 | 49–57 | 48–59 |
+| Nieuw-Vlaamse Alliantie – Mouvement Réformateur – Christen-Democratisch en Vlaams – Anders | 62 | 50 | 0% | 47–53 | 47–54 | 46–54 | 45–56 |
+| Mouvement Réformateur – Christen-Democratisch en Vlaams – Les Engagés – Anders – Groen – Ecolo | 61 | 48 | 0% | 45–50 | 45–51 | 44–52 | 43–53 |
+| Mouvement Réformateur – Vooruit – Parti Socialiste – Anders | 56 | 47 | 0% | 44–50 | 43–51 | 43–51 | 42–52 |
+| Mouvement Réformateur – Christen-Democratisch en Vlaams – Les Engagés – Anders | 52 | 39 | 0% | 36–41 | 36–42 | 35–43 | 34–44 |
 
 ### Vooruit – Parti Socialiste – Christen-Democratisch en Vlaams – Les Engagés – Partij van de Arbeid van België – Parti du Travail de Belgique – Groen – Ecolo
 
@@ -572,22 +558,22 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 76 | 0.1% | 100% | Majority |
-| 77 | 0.5% | 99.9% |  |
-| 78 | 2% | 99.4% | Last Result |
-| 79 | 4% | 98% |  |
-| 80 | 8% | 93% |  |
-| 81 | 12% | 85% | Median |
-| 82 | 14% | 74% |  |
-| 83 | 15% | 60% |  |
-| 84 | 14% | 45% |  |
-| 85 | 12% | 31% |  |
-| 86 | 9% | 19% |  |
-| 87 | 5% | 10% |  |
-| 88 | 3% | 5% |  |
-| 89 | 1.2% | 2% |  |
+| 76 | 0% | 100% | Majority |
+| 77 | 0.2% | 99.9% |  |
+| 78 | 0.5% | 99.8% | Last Result |
+| 79 | 2% | 99.2% |  |
+| 80 | 4% | 98% |  |
+| 81 | 8% | 94% |  |
+| 82 | 12% | 86% |  |
+| 83 | 15% | 75% |  |
+| 84 | 16% | 60% | Median |
+| 85 | 16% | 44% |  |
+| 86 | 13% | 28% |  |
+| 87 | 8% | 15% |  |
+| 88 | 4% | 6% |  |
+| 89 | 2% | 2% |  |
 | 90 | 0.4% | 0.6% |  |
-| 91 | 0.1% | 0.2% |  |
+| 91 | 0.1% | 0.1% |  |
 | 92 | 0% | 0% |  |
 
 ### Mouvement Réformateur – Vooruit – Parti Socialiste – Christen-Democratisch en Vlaams – Les Engagés – Anders – Groen – Ecolo
@@ -596,24 +582,23 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 70 | 0.2% | 100% |  |
-| 71 | 0.9% | 99.8% |  |
-| 72 | 3% | 98.8% |  |
-| 73 | 7% | 96% |  |
-| 74 | 10% | 89% |  |
-| 75 | 11% | 79% | Median |
-| 76 | 11% | 68% | Majority |
-| 77 | 9% | 57% |  |
-| 78 | 9% | 47% |  |
-| 79 | 9% | 39% |  |
-| 80 | 9% | 30% |  |
-| 81 | 8% | 22% |  |
-| 82 | 6% | 14% |  |
-| 83 | 4% | 8% |  |
-| 84 | 2% | 4% |  |
-| 85 | 1.0% | 2% |  |
-| 86 | 0.4% | 0.5% |  |
-| 87 | 0.1% | 0.2% |  |
+| 71 | 0.1% | 100% |  |
+| 72 | 0.3% | 99.9% |  |
+| 73 | 1.1% | 99.6% |  |
+| 74 | 3% | 98.5% |  |
+| 75 | 7% | 95% |  |
+| 76 | 11% | 89% | Majority |
+| 77 | 15% | 78% |  |
+| 78 | 17% | 63% | Median |
+| 79 | 17% | 47% |  |
+| 80 | 14% | 30% |  |
+| 81 | 9% | 17% |  |
+| 82 | 5% | 8% |  |
+| 83 | 2% | 3% |  |
+| 84 | 0.8% | 1.1% |  |
+| 85 | 0.3% | 0.3% |  |
+| 86 | 0.1% | 0.1% |  |
+| 87 | 0% | 0% |  |
 | 88 | 0% | 0% |  |
 | 89 | 0% | 0% |  |
 | 90 | 0% | 0% | Last Result |
@@ -625,52 +610,49 @@ Only polls for which at least the sample size has been published are included in
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 68 | 0.1% | 100% |  |
-| 69 | 0.2% | 99.9% |  |
-| 70 | 0.6% | 99.7% |  |
-| 71 | 1.3% | 99.1% |  |
-| 72 | 3% | 98% |  |
-| 73 | 5% | 95% |  |
-| 74 | 7% | 91% |  |
-| 75 | 10% | 84% | Median |
-| 76 | 13% | 74% | Majority |
-| 77 | 15% | 61% |  |
-| 78 | 15% | 46% | Last Result |
-| 79 | 12% | 31% |  |
-| 80 | 9% | 19% |  |
-| 81 | 5% | 10% |  |
-| 82 | 3% | 4% |  |
-| 83 | 1.0% | 1.4% |  |
-| 84 | 0.3% | 0.4% |  |
-| 85 | 0.1% | 0.1% |  |
-| 86 | 0% | 0% |  |
+| 69 | 0.3% | 99.9% |  |
+| 70 | 1.0% | 99.7% |  |
+| 71 | 3% | 98.7% |  |
+| 72 | 7% | 96% |  |
+| 73 | 12% | 89% |  |
+| 74 | 17% | 76% |  |
+| 75 | 18% | 60% | Median |
+| 76 | 16% | 42% | Majority |
+| 77 | 12% | 25% |  |
+| 78 | 7% | 13% | Last Result |
+| 79 | 4% | 6% |  |
+| 80 | 1.5% | 2% |  |
+| 81 | 0.5% | 0.7% |  |
+| 82 | 0.2% | 0.2% |  |
+| 83 | 0% | 0.1% |  |
+| 84 | 0% | 0% |  |
 
-### Nieuw-Vlaamse Alliantie – Mouvement Réformateur – Vooruit – Christen-Democratisch en Vlaams – Les Engagés
+### Mouvement Réformateur – Vooruit – Parti Socialiste – Christen-Democratisch en Vlaams – Les Engagés – Anders
 
-![Graph with seats probability mass function not yet produced](average-coalitions-seats-pmf-n-va–mr–vooruit–cdv–le.png "Seats Probability Mass Function")
+![Graph with seats probability mass function not yet produced](average-coalitions-seats-pmf-mr–vooruit–ps–cdv–le–anders.png "Seats Probability Mass Function")
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 62 | 0.1% | 100% |  |
-| 63 | 0.3% | 99.9% |  |
-| 64 | 0.8% | 99.6% |  |
-| 65 | 2% | 98.8% |  |
-| 66 | 3% | 97% |  |
-| 67 | 5% | 94% |  |
-| 68 | 7% | 89% |  |
-| 69 | 8% | 83% |  |
-| 70 | 8% | 75% | Median |
-| 71 | 8% | 66% |  |
-| 72 | 9% | 58% |  |
-| 73 | 10% | 49% |  |
-| 74 | 11% | 39% |  |
-| 75 | 10% | 28% |  |
-| 76 | 8% | 18% | Majority |
-| 77 | 6% | 10% |  |
-| 78 | 3% | 5% |  |
-| 79 | 1.3% | 2% |  |
-| 80 | 0.4% | 0.5% |  |
-| 81 | 0.1% | 0.1% |  |
-| 82 | 0% | 0% | Last Result |
+| 63 | 0.5% | 99.9% |  |
+| 64 | 1.4% | 99.4% |  |
+| 65 | 3% | 98% |  |
+| 66 | 6% | 95% |  |
+| 67 | 10% | 88% |  |
+| 68 | 14% | 78% |  |
+| 69 | 16% | 64% | Median |
+| 70 | 16% | 48% |  |
+| 71 | 13% | 33% |  |
+| 72 | 9% | 20% |  |
+| 73 | 6% | 10% |  |
+| 74 | 3% | 5% |  |
+| 75 | 1.2% | 2% |  |
+| 76 | 0.4% | 0.5% | Majority |
+| 77 | 0.1% | 0.1% |  |
+| 78 | 0% | 0% |  |
+| 79 | 0% | 0% |  |
+| 80 | 0% | 0% |  |
+| 81 | 0% | 0% | Last Result |
 
 ### Nieuw-Vlaamse Alliantie – Mouvement Réformateur – Vooruit – Parti Socialiste – Anders
 
@@ -680,50 +662,51 @@ Only polls for which at least the sample size has been published are included in
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 62 | 0.1% | 100% |  |
 | 63 | 0.3% | 99.9% |  |
-| 64 | 0.6% | 99.6% |  |
-| 65 | 1.4% | 99.0% |  |
-| 66 | 3% | 98% |  |
-| 67 | 5% | 95% |  |
-| 68 | 7% | 90% |  |
-| 69 | 9% | 84% |  |
-| 70 | 10% | 75% | Median |
-| 71 | 11% | 65% |  |
-| 72 | 12% | 54% |  |
-| 73 | 13% | 42% |  |
-| 74 | 12% | 29% |  |
-| 75 | 8% | 18% |  |
-| 76 | 5% | 9% | Majority |
-| 77 | 3% | 4% |  |
-| 78 | 1.1% | 1.5% |  |
-| 79 | 0.3% | 0.4% |  |
-| 80 | 0.1% | 0.1% | Last Result |
-| 81 | 0% | 0% |  |
+| 64 | 1.3% | 99.6% |  |
+| 65 | 4% | 98% |  |
+| 66 | 7% | 95% |  |
+| 67 | 12% | 87% |  |
+| 68 | 16% | 75% | Median |
+| 69 | 18% | 59% |  |
+| 70 | 16% | 41% |  |
+| 71 | 12% | 25% |  |
+| 72 | 7% | 13% |  |
+| 73 | 3% | 6% |  |
+| 74 | 1.4% | 2% |  |
+| 75 | 0.6% | 0.9% |  |
+| 76 | 0.2% | 0.3% | Majority |
+| 77 | 0.1% | 0.1% |  |
+| 78 | 0% | 0% |  |
+| 79 | 0% | 0% |  |
+| 80 | 0% | 0% | Last Result |
 
-### Mouvement Réformateur – Vooruit – Parti Socialiste – Christen-Democratisch en Vlaams – Les Engagés – Anders
+### Nieuw-Vlaamse Alliantie – Mouvement Réformateur – Vooruit – Christen-Democratisch en Vlaams – Les Engagés
 
-![Graph with seats probability mass function not yet produced](average-coalitions-seats-pmf-mr–vooruit–ps–cdv–le–anders.png "Seats Probability Mass Function")
+![Graph with seats probability mass function not yet produced](average-coalitions-seats-pmf-n-va–mr–vooruit–cdv–le.png "Seats Probability Mass Function")
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 63 | 0.2% | 100% |  |
-| 64 | 1.3% | 99.7% |  |
-| 65 | 5% | 98% |  |
-| 66 | 10% | 94% |  |
-| 67 | 13% | 83% | Median |
-| 68 | 13% | 70% |  |
-| 69 | 13% | 56% |  |
-| 70 | 12% | 44% |  |
-| 71 | 10% | 32% |  |
-| 72 | 8% | 22% |  |
-| 73 | 6% | 14% |  |
-| 74 | 4% | 8% |  |
-| 75 | 2% | 4% |  |
-| 76 | 1.1% | 2% | Majority |
-| 77 | 0.4% | 0.7% |  |
-| 78 | 0.2% | 0.2% |  |
-| 79 | 0.1% | 0.1% |  |
+| 62 | 0.1% | 100% |  |
+| 63 | 0.5% | 99.8% |  |
+| 64 | 2% | 99.3% |  |
+| 65 | 4% | 98% |  |
+| 66 | 8% | 93% |  |
+| 67 | 13% | 85% |  |
+| 68 | 17% | 72% |  |
+| 69 | 17% | 56% | Median |
+| 70 | 15% | 38% |  |
+| 71 | 11% | 23% |  |
+| 72 | 7% | 12% |  |
+| 73 | 3% | 5% |  |
+| 74 | 1.4% | 2% |  |
+| 75 | 0.5% | 0.6% |  |
+| 76 | 0.1% | 0.2% | Majority |
+| 77 | 0% | 0% |  |
+| 78 | 0% | 0% |  |
+| 79 | 0% | 0% |  |
 | 80 | 0% | 0% |  |
-| 81 | 0% | 0% | Last Result |
+| 81 | 0% | 0% |  |
+| 82 | 0% | 0% | Last Result |
 
 ### Mouvement Réformateur – Vooruit – Parti Socialiste – Christen-Democratisch en Vlaams – Anders – Groen – Ecolo
 
@@ -731,54 +714,22 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 57 | 0.1% | 100% |  |
-| 58 | 0.4% | 99.9% |  |
-| 59 | 1.3% | 99.6% |  |
-| 60 | 4% | 98% |  |
-| 61 | 7% | 95% |  |
-| 62 | 10% | 88% |  |
-| 63 | 12% | 78% | Median |
-| 64 | 12% | 67% |  |
-| 65 | 11% | 55% |  |
-| 66 | 10% | 44% |  |
-| 67 | 9% | 35% |  |
-| 68 | 8% | 26% |  |
-| 69 | 7% | 18% |  |
-| 70 | 5% | 11% |  |
-| 71 | 3% | 6% |  |
-| 72 | 2% | 3% |  |
-| 73 | 0.8% | 1.3% |  |
-| 74 | 0.3% | 0.5% |  |
-| 75 | 0.1% | 0.2% |  |
-| 76 | 0% | 0% | Last Result, Majority |
-
-### Nieuw-Vlaamse Alliantie – Mouvement Réformateur – Christen-Democratisch en Vlaams – Les Engagés – Anders
-
-![Graph with seats probability mass function not yet produced](average-coalitions-seats-pmf-n-va–mr–cdv–le–anders.png "Seats Probability Mass Function")
-
-| Number of Seats | Probability | Accumulated | Special Marks |
-|:---------------:|:-----------:|:-----------:|:-------------:|
-| 55 | 0.1% | 100% |  |
-| 56 | 0.3% | 99.9% |  |
-| 57 | 0.7% | 99.6% |  |
-| 58 | 1.4% | 98.9% |  |
-| 59 | 3% | 97% |  |
-| 60 | 5% | 95% |  |
-| 61 | 7% | 90% |  |
-| 62 | 8% | 82% |  |
-| 63 | 9% | 74% |  |
-| 64 | 8% | 65% | Median |
-| 65 | 8% | 57% |  |
-| 66 | 8% | 50% |  |
-| 67 | 10% | 42% |  |
-| 68 | 12% | 32% |  |
-| 69 | 10% | 20% |  |
-| 70 | 6% | 10% |  |
-| 71 | 3% | 4% |  |
-| 72 | 0.8% | 1.1% |  |
-| 73 | 0.2% | 0.3% |  |
-| 74 | 0% | 0% |  |
-| 75 | 0% | 0% |  |
+| 60 | 0.1% | 100% |  |
+| 61 | 0.2% | 99.9% |  |
+| 62 | 0.9% | 99.7% |  |
+| 63 | 2% | 98.8% |  |
+| 64 | 5% | 96% |  |
+| 65 | 10% | 91% |  |
+| 66 | 13% | 81% |  |
+| 67 | 16% | 68% | Median |
+| 68 | 17% | 52% |  |
+| 69 | 15% | 35% |  |
+| 70 | 10% | 21% |  |
+| 71 | 6% | 11% |  |
+| 72 | 3% | 5% |  |
+| 73 | 1.2% | 2% |  |
+| 74 | 0.4% | 0.6% |  |
+| 75 | 0.1% | 0.1% |  |
 | 76 | 0% | 0% | Last Result, Majority |
 
 ### Vooruit – Parti Socialiste – Christen-Democratisch en Vlaams – Les Engagés – Groen – Ecolo
@@ -787,24 +738,22 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 52 | 0.1% | 100% |  |
-| 53 | 0.5% | 99.9% |  |
-| 54 | 2% | 99.4% |  |
-| 55 | 4% | 98% |  |
-| 56 | 8% | 93% |  |
-| 57 | 11% | 85% |  |
-| 58 | 11% | 74% | Median |
-| 59 | 10% | 63% |  |
-| 60 | 8% | 53% |  |
-| 61 | 8% | 45% |  |
-| 62 | 8% | 37% |  |
-| 63 | 8% | 29% | Last Result |
-| 64 | 7% | 21% |  |
-| 65 | 6% | 13% |  |
+| 54 | 0% | 100% |  |
+| 55 | 0.2% | 99.9% |  |
+| 56 | 0.7% | 99.7% |  |
+| 57 | 2% | 99.0% |  |
+| 58 | 5% | 97% |  |
+| 59 | 9% | 92% |  |
+| 60 | 12% | 84% |  |
+| 61 | 15% | 72% |  |
+| 62 | 16% | 57% | Median |
+| 63 | 15% | 41% | Last Result |
+| 64 | 11% | 26% |  |
+| 65 | 8% | 15% |  |
 | 66 | 4% | 7% |  |
 | 67 | 2% | 3% |  |
-| 68 | 0.9% | 1.3% |  |
-| 69 | 0.3% | 0.4% |  |
+| 68 | 0.7% | 0.9% |  |
+| 69 | 0.2% | 0.3% |  |
 | 70 | 0.1% | 0.1% |  |
 | 71 | 0% | 0% |  |
 
@@ -814,23 +763,54 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 53 | 0.1% | 100% | Last Result |
-| 54 | 0.3% | 99.9% |  |
-| 55 | 1.1% | 99.6% |  |
-| 56 | 3% | 98% |  |
-| 57 | 6% | 95% |  |
-| 58 | 10% | 89% |  |
-| 59 | 14% | 79% | Median |
-| 60 | 16% | 65% |  |
-| 61 | 16% | 48% |  |
-| 62 | 13% | 33% |  |
-| 63 | 9% | 20% |  |
+| 53 | 0% | 100% | Last Result |
+| 54 | 0% | 100% |  |
+| 55 | 0.2% | 99.9% |  |
+| 56 | 0.9% | 99.7% |  |
+| 57 | 3% | 98.9% |  |
+| 58 | 6% | 96% |  |
+| 59 | 9% | 90% |  |
+| 60 | 13% | 81% |  |
+| 61 | 16% | 69% | Median |
+| 62 | 17% | 53% |  |
+| 63 | 15% | 36% |  |
+| 64 | 11% | 22% |  |
+| 65 | 6% | 11% |  |
+| 66 | 3% | 5% |  |
+| 67 | 1.2% | 2% |  |
+| 68 | 0.4% | 0.5% |  |
+| 69 | 0.1% | 0.1% |  |
+| 70 | 0% | 0% |  |
+
+### Nieuw-Vlaamse Alliantie – Mouvement Réformateur – Christen-Democratisch en Vlaams – Les Engagés – Anders
+
+![Graph with seats probability mass function not yet produced](average-coalitions-seats-pmf-n-va–mr–cdv–le–anders.png "Seats Probability Mass Function")
+
+| Number of Seats | Probability | Accumulated | Special Marks |
+|:---------------:|:-----------:|:-----------:|:-------------:|
+| 54 | 0.1% | 100% |  |
+| 55 | 0.4% | 99.9% |  |
+| 56 | 2% | 99.4% |  |
+| 57 | 4% | 98% |  |
+| 58 | 8% | 94% |  |
+| 59 | 13% | 86% |  |
+| 60 | 17% | 73% |  |
+| 61 | 19% | 56% | Median |
+| 62 | 16% | 37% |  |
+| 63 | 11% | 21% |  |
 | 64 | 6% | 10% |  |
-| 65 | 3% | 5% |  |
-| 66 | 1.2% | 2% |  |
-| 67 | 0.4% | 0.6% |  |
+| 65 | 3% | 4% |  |
+| 66 | 1.1% | 2% |  |
+| 67 | 0.5% | 0.6% |  |
 | 68 | 0.1% | 0.2% |  |
-| 69 | 0% | 0% |  |
+| 69 | 0% | 0.1% |  |
+| 70 | 0% | 0% |  |
+| 71 | 0% | 0% |  |
+| 72 | 0% | 0% |  |
+| 73 | 0% | 0% |  |
+| 74 | 0% | 0% |  |
+| 75 | 0% | 0% |  |
+| 76 | 0% | 0% | Last Result, Majority |
 
 ### Mouvement Réformateur – Parti Socialiste – Christen-Democratisch en Vlaams – Les Engagés – Anders
 
@@ -838,21 +818,22 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 53 | 0.1% | 100% |  |
-| 54 | 0.8% | 99.9% |  |
-| 55 | 4% | 99.0% |  |
-| 56 | 11% | 95% |  |
-| 57 | 20% | 84% | Median |
-| 58 | 21% | 64% |  |
-| 59 | 15% | 43% |  |
-| 60 | 11% | 28% |  |
-| 61 | 7% | 18% |  |
-| 62 | 5% | 10% |  |
-| 63 | 3% | 5% |  |
-| 64 | 1.5% | 3% |  |
-| 65 | 0.7% | 1.1% |  |
-| 66 | 0.3% | 0.4% |  |
-| 67 | 0.1% | 0.1% |  |
+| 52 | 0.1% | 100% |  |
+| 53 | 0.8% | 99.9% |  |
+| 54 | 3% | 99.1% |  |
+| 55 | 6% | 97% |  |
+| 56 | 11% | 90% |  |
+| 57 | 16% | 79% |  |
+| 58 | 19% | 63% | Median |
+| 59 | 18% | 45% |  |
+| 60 | 13% | 27% |  |
+| 61 | 8% | 14% |  |
+| 62 | 4% | 6% |  |
+| 63 | 1.4% | 2% |  |
+| 64 | 0.5% | 0.7% |  |
+| 65 | 0.2% | 0.2% |  |
+| 66 | 0% | 0% |  |
+| 67 | 0% | 0% |  |
 | 68 | 0% | 0% | Last Result |
 
 ### Mouvement Réformateur – Vooruit – Parti Socialiste – Anders – Groen – Ecolo
@@ -861,52 +842,23 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 47 | 0% | 100% |  |
-| 48 | 0.3% | 99.9% |  |
-| 49 | 1.4% | 99.6% |  |
-| 50 | 4% | 98% |  |
-| 51 | 8% | 94% |  |
-| 52 | 11% | 87% |  |
-| 53 | 13% | 75% | Median |
-| 54 | 13% | 63% |  |
-| 55 | 12% | 50% |  |
-| 56 | 10% | 38% |  |
-| 57 | 9% | 28% |  |
-| 58 | 7% | 19% |  |
-| 59 | 5% | 12% |  |
-| 60 | 3% | 7% |  |
-| 61 | 2% | 3% |  |
-| 62 | 0.9% | 1.4% |  |
-| 63 | 0.4% | 0.5% |  |
-| 64 | 0.1% | 0.2% |  |
+| 49 | 0.1% | 100% |  |
+| 50 | 0.6% | 99.8% |  |
+| 51 | 2% | 99.3% |  |
+| 52 | 5% | 97% |  |
+| 53 | 9% | 93% |  |
+| 54 | 12% | 84% |  |
+| 55 | 15% | 72% | Median |
+| 56 | 17% | 57% |  |
+| 57 | 16% | 40% |  |
+| 58 | 11% | 24% |  |
+| 59 | 7% | 13% |  |
+| 60 | 4% | 6% |  |
+| 61 | 2% | 2% |  |
+| 62 | 0.6% | 0.8% |  |
+| 63 | 0.2% | 0.2% |  |
+| 64 | 0% | 0.1% |  |
 | 65 | 0% | 0% | Last Result |
-
-### Nieuw-Vlaamse Alliantie – Mouvement Réformateur – Christen-Democratisch en Vlaams – Anders
-
-![Graph with seats probability mass function not yet produced](average-coalitions-seats-pmf-n-va–mr–cdv–anders.png "Seats Probability Mass Function")
-
-| Number of Seats | Probability | Accumulated | Special Marks |
-|:---------------:|:-----------:|:-----------:|:-------------:|
-| 43 | 0.1% | 100% |  |
-| 44 | 0.3% | 99.9% |  |
-| 45 | 0.8% | 99.6% |  |
-| 46 | 2% | 98.7% |  |
-| 47 | 3% | 97% |  |
-| 48 | 6% | 94% |  |
-| 49 | 9% | 87% |  |
-| 50 | 10% | 78% |  |
-| 51 | 8% | 68% |  |
-| 52 | 6% | 60% | Median |
-| 53 | 6% | 54% |  |
-| 54 | 7% | 47% |  |
-| 55 | 9% | 40% |  |
-| 56 | 11% | 31% |  |
-| 57 | 10% | 20% |  |
-| 58 | 7% | 10% |  |
-| 59 | 3% | 3% |  |
-| 60 | 0.6% | 0.7% |  |
-| 61 | 0.1% | 0.1% |  |
-| 62 | 0% | 0% | Last Result |
 
 ### Vooruit – Parti Socialiste – Christen-Democratisch en Vlaams – Les Engagés
 
@@ -914,23 +866,48 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 46 | 0.3% | 100% |  |
-| 47 | 2% | 99.6% |  |
-| 48 | 7% | 98% |  |
-| 49 | 13% | 90% |  |
-| 50 | 13% | 77% | Median |
-| 51 | 12% | 64% |  |
-| 52 | 12% | 52% |  |
-| 53 | 11% | 41% |  |
-| 54 | 9% | 30% | Last Result |
-| 55 | 8% | 21% |  |
-| 56 | 6% | 13% |  |
-| 57 | 4% | 7% |  |
-| 58 | 2% | 3% |  |
-| 59 | 0.9% | 1.4% |  |
-| 60 | 0.4% | 0.5% |  |
-| 61 | 0.1% | 0.1% |  |
-| 62 | 0% | 0% |  |
+| 47 | 0.2% | 100% |  |
+| 48 | 1.3% | 99.8% |  |
+| 49 | 4% | 98% |  |
+| 50 | 7% | 94% |  |
+| 51 | 11% | 87% |  |
+| 52 | 17% | 76% |  |
+| 53 | 18% | 59% | Median |
+| 54 | 15% | 41% | Last Result |
+| 55 | 12% | 25% |  |
+| 56 | 8% | 14% |  |
+| 57 | 4% | 6% |  |
+| 58 | 2% | 2% |  |
+| 59 | 0.4% | 0.5% |  |
+| 60 | 0.1% | 0.1% |  |
+| 61 | 0% | 0% |  |
+
+### Nieuw-Vlaamse Alliantie – Mouvement Réformateur – Christen-Democratisch en Vlaams – Anders
+
+![Graph with seats probability mass function not yet produced](average-coalitions-seats-pmf-n-va–mr–cdv–anders.png "Seats Probability Mass Function")
+
+| Number of Seats | Probability | Accumulated | Special Marks |
+|:---------------:|:-----------:|:-----------:|:-------------:|
+| 43 | 0% | 100% |  |
+| 44 | 0.2% | 99.9% |  |
+| 45 | 0.9% | 99.7% |  |
+| 46 | 3% | 98.8% |  |
+| 47 | 6% | 96% |  |
+| 48 | 11% | 90% |  |
+| 49 | 16% | 78% |  |
+| 50 | 19% | 62% | Median |
+| 51 | 18% | 43% |  |
+| 52 | 12% | 25% |  |
+| 53 | 7% | 12% |  |
+| 54 | 3% | 6% |  |
+| 55 | 1.4% | 2% |  |
+| 56 | 0.6% | 0.8% |  |
+| 57 | 0.2% | 0.3% |  |
+| 58 | 0.1% | 0.1% |  |
+| 59 | 0% | 0% |  |
+| 60 | 0% | 0% |  |
+| 61 | 0% | 0% |  |
+| 62 | 0% | 0% | Last Result |
 
 ### Mouvement Réformateur – Christen-Democratisch en Vlaams – Les Engagés – Anders – Groen – Ecolo
 
@@ -938,22 +915,23 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 42 | 0.1% | 100% |  |
-| 43 | 0.6% | 99.9% |  |
-| 44 | 2% | 99.2% |  |
-| 45 | 8% | 97% |  |
-| 46 | 13% | 89% |  |
-| 47 | 16% | 76% | Median |
-| 48 | 17% | 61% |  |
-| 49 | 15% | 43% |  |
-| 50 | 11% | 28% |  |
-| 51 | 8% | 17% |  |
-| 52 | 5% | 10% |  |
-| 53 | 3% | 5% |  |
-| 54 | 1.4% | 2% |  |
-| 55 | 0.7% | 1.1% |  |
-| 56 | 0.3% | 0.4% |  |
-| 57 | 0.1% | 0.1% |  |
+| 41 | 0.1% | 100% |  |
+| 42 | 0.2% | 99.9% |  |
+| 43 | 1.0% | 99.7% |  |
+| 44 | 3% | 98.7% |  |
+| 45 | 8% | 96% |  |
+| 46 | 15% | 88% |  |
+| 47 | 20% | 73% |  |
+| 48 | 21% | 53% | Median |
+| 49 | 16% | 32% |  |
+| 50 | 9% | 16% |  |
+| 51 | 4% | 8% |  |
+| 52 | 2% | 3% |  |
+| 53 | 0.8% | 1.1% |  |
+| 54 | 0.3% | 0.4% |  |
+| 55 | 0.1% | 0.1% |  |
+| 56 | 0% | 0% |  |
+| 57 | 0% | 0% |  |
 | 58 | 0% | 0% |  |
 | 59 | 0% | 0% |  |
 | 60 | 0% | 0% |  |
@@ -965,21 +943,21 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 41 | 0.4% | 100% |  |
-| 42 | 2% | 99.5% |  |
-| 43 | 6% | 97% |  |
-| 44 | 12% | 91% |  |
-| 45 | 16% | 79% | Median |
-| 46 | 16% | 63% |  |
-| 47 | 14% | 47% |  |
-| 48 | 13% | 33% |  |
-| 49 | 9% | 20% |  |
-| 50 | 6% | 11% |  |
-| 51 | 3% | 5% |  |
-| 52 | 1.5% | 2% |  |
-| 53 | 0.6% | 0.8% |  |
-| 54 | 0.2% | 0.2% |  |
-| 55 | 0% | 0.1% |  |
+| 41 | 0.3% | 100% |  |
+| 42 | 1.4% | 99.7% |  |
+| 43 | 4% | 98% |  |
+| 44 | 8% | 94% |  |
+| 45 | 13% | 86% |  |
+| 46 | 15% | 73% | Median |
+| 47 | 16% | 58% |  |
+| 48 | 16% | 42% |  |
+| 49 | 13% | 26% |  |
+| 50 | 8% | 13% |  |
+| 51 | 4% | 5% |  |
+| 52 | 1.2% | 2% |  |
+| 53 | 0.3% | 0.4% |  |
+| 54 | 0.1% | 0.1% |  |
+| 55 | 0% | 0% |  |
 | 56 | 0% | 0% | Last Result |
 
 ### Mouvement Réformateur – Christen-Democratisch en Vlaams – Les Engagés – Anders
@@ -988,20 +966,22 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 35 | 0.3% | 100% |  |
-| 36 | 1.3% | 99.7% |  |
-| 37 | 5% | 98% |  |
-| 38 | 13% | 94% |  |
-| 39 | 22% | 81% | Median |
-| 40 | 23% | 58% |  |
-| 41 | 16% | 35% |  |
-| 42 | 9% | 20% |  |
-| 43 | 5% | 10% |  |
-| 44 | 3% | 5% |  |
-| 45 | 1.4% | 2% |  |
-| 46 | 0.6% | 1.0% |  |
-| 47 | 0.3% | 0.4% |  |
-| 48 | 0.1% | 0.1% |  |
+| 33 | 0.2% | 100% |  |
+| 34 | 1.1% | 99.8% |  |
+| 35 | 3% | 98.7% |  |
+| 36 | 8% | 95% |  |
+| 37 | 14% | 88% |  |
+| 38 | 18% | 74% |  |
+| 39 | 20% | 56% | Median |
+| 40 | 17% | 36% |  |
+| 41 | 11% | 19% |  |
+| 42 | 5% | 8% |  |
+| 43 | 2% | 3% |  |
+| 44 | 0.8% | 1.2% |  |
+| 45 | 0.3% | 0.3% |  |
+| 46 | 0.1% | 0.1% |  |
+| 47 | 0% | 0% |  |
+| 48 | 0% | 0% |  |
 | 49 | 0% | 0% |  |
 | 50 | 0% | 0% |  |
 | 51 | 0% | 0% |  |
@@ -1010,7 +990,7 @@ Only polls for which at least the sample size has been published are included in
 
 ## Technical Information
 
-+ **Number of polls included in this average:** 2
++ **Number of polls included in this average:** 1
 + **Lowest number of simulations done in a poll included in this average:** 2,097,152
-+ **Total number of simulations done in the polls included in this average:** 4,194,304
++ **Total number of simulations done in the polls included in this average:** 2,097,152
 + **Error estimate:** 0.96%
