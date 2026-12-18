@@ -10,7 +10,9 @@ Last result: **16.7%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 12.8% | 12.2–13.1% | 12.0–13.1% | 11.8–13.1% | 11.4–13.2% |
+| N/A | [Poll Average](average.html) | 12.7% | 12.1–13.0% | 11.9–13.0% | 11.8–13.0% | 11.4–13.0% |
+| [12–16 December 2026](2026-12-16-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 14.1% | 12.4–13.2% | 12.2–13.2% | 12.0–13.3% | 11.7–13.3% |
+| [7–12 December 2026](2026-12-12-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 14.6% | N/A | N/A | N/A | N/A |
 | [5–26 November 2026](2026-11-26-Dedicated-iVOX.html) | Dedicated-iVOX <br> LN24–Het Laatste Nieuws and VTM | 13.7% | 12.0–12.8% | 11.8–12.8% | 11.6–12.8% | 11.3–12.8% |
 | [8–15 September 2026](2026-09-15-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 14.7% | 12.9–13.7% | 12.7–13.8% | 12.5–13.8% | 12.1–13.8% |
 | [1–9 June 2026](2026-06-09-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 14.2% | 12.5–13.3% | 12.3–13.4% | 12.1–13.4% | 11.8–13.4% |
@@ -31,13 +33,13 @@ The following table shows the probability mass function per percentage block of 
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
 | 9.5–10.5% | 0% | 100% |  |
-| 10.5–11.5% | 1.0% | 100% |  |
-| 11.5–12.5% | 27% | 99.0% |  |
-| 12.5–13.5% | 100% | 72% | Median |
+| 10.5–11.5% | 1.1% | 100% |  |
+| 11.5–12.5% | 33% | 98.9% |  |
+| 12.5–13.5% | 100% | 66% | Median |
 | 13.5–14.5% | 100% | 0% |  |
 | 14.5–15.5% | 100% | 0% |  |
-| 15.5–16.5% | 59% | 0% |  |
-| 16.5–17.5% | 6% | 0% | Last Result |
+| 15.5–16.5% | 24% | 0% |  |
+| 16.5–17.5% | 1.1% | 0% | Last Result |
 
 
 ## Seats
@@ -48,7 +50,9 @@ Last result: **24** seats (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 21 | 20–24 | 18–24 | 18–24 | 17–26 |
+| N/A | [Poll Average](average.html) | 21 | 19–24 | 18–24 | 18–24 | 17–25 |
+| [12–16 December 2026](2026-12-16-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 21 | 19–24 | 19–24 | 18–25 | 17–25 |
+| [7–12 December 2026](2026-12-12-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM |  |  |  |  |  |
 | [5–26 November 2026](2026-11-26-Dedicated-iVOX.html) | Dedicated-iVOX <br> LN24–Het Laatste Nieuws and VTM | 21 | 19–23 | 18–24 | 18–24 | 17–24 |
 | [8–15 September 2026](2026-09-15-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 22 | 21–24 | 20–24 | 20–25 | 18–26 |
 | [1–9 June 2026](2026-06-09-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 22 | 20–24 | 19–25 | 18–25 | 17–26 |
@@ -70,17 +74,16 @@ The following table shows the probability mass function per seat for the [poll a
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 17 | 1.1% | 100% |  |
-| 18 | 4% | 98.8% |  |
-| 19 | 5% | 95% |  |
-| 20 | 9% | 90% |  |
-| 21 | 32% | 81% | Median |
-| 22 | 23% | 48% |  |
-| 23 | 13% | 25% |  |
+| 17 | 2% | 100% |  |
+| 18 | 6% | 98% |  |
+| 19 | 10% | 93% |  |
+| 20 | 16% | 83% |  |
+| 21 | 28% | 67% | Median |
+| 22 | 18% | 40% |  |
+| 23 | 10% | 22% |  |
 | 24 | 10% | 12% | Last Result |
-| 25 | 2% | 2% |  |
-| 26 | 0.3% | 0.5% |  |
-| 27 | 0.1% | 0.2% |  |
-| 28 | 0% | 0% |  |
+| 25 | 1.4% | 2% |  |
+| 26 | 0.1% | 0.1% |  |
+| 27 | 0% | 0% |  |
 
 

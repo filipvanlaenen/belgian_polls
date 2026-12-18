@@ -10,7 +10,9 @@ Last result: **8.1%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 8.1% | 7.3–8.8% | 7.1–8.9% | 6.9–8.9% | 6.5–9.0% |
+| N/A | [Poll Average](average.html) | 9.0% | 7.7–10.4% | 7.4–10.6% | 7.2–10.7% | 6.8–10.7% |
+| [12–16 December 2026](2026-12-16-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 10.1% | 9.2–10.8% | 9.0–10.9% | 8.8–11.0% | 8.4–11.1% |
+| [7–12 December 2026](2026-12-12-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 8.3% | N/A | N/A | N/A | N/A |
 | [5–26 November 2026](2026-11-26-Dedicated-iVOX.html) | Dedicated-iVOX <br> LN24–Het Laatste Nieuws and VTM | 8.2% | 7.4–8.8% | 7.2–8.9% | 7.0–9.0% | 6.6–9.1% |
 | [8–15 September 2026](2026-09-15-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 8.0% | 7.2–8.7% | 7.0–8.8% | 6.8–8.8% | 6.4–8.9% |
 | [1–9 June 2026](2026-06-09-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 8.0% | 7.2–8.6% | 7.0–8.8% | 6.8–8.8% | 6.4–8.9% |
@@ -31,11 +33,13 @@ The following table shows the probability mass function per percentage block of 
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
 | 4.5–5.5% | 0% | 100% |  |
-| 5.5–6.5% | 0.6% | 100% |  |
-| 6.5–7.5% | 19% | 99.4% |  |
-| 7.5–8.5% | 60% | 80% | Last Result, Median |
-| 8.5–9.5% | 29% | 20% |  |
-| 9.5–10.5% | 3% | 0% |  |
+| 5.5–6.5% | 0.2% | 100% |  |
+| 6.5–7.5% | 8% | 99.8% |  |
+| 7.5–8.5% | 30% | 92% | Last Result |
+| 8.5–9.5% | 26% | 62% | Median |
+| 9.5–10.5% | 30% | 36% |  |
+| 10.5–11.5% | 15% | 6% |  |
+| 11.5–12.5% | 2% | 0% |  |
 
 
 ## Seats
@@ -46,7 +50,9 @@ Last result: **13** seats (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 12 | 9–13 | 9–13 | 9–14 | 9–15 |
+| N/A | [Poll Average](average.html) | 13 | 10–16 | 9–17 | 9–17 | 9–17 |
+| [12–16 December 2026](2026-12-16-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 15 | 13–17 | 13–17 | 13–17 | 12–18 |
+| [7–12 December 2026](2026-12-12-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM |  |  |  |  |  |
 | [5–26 November 2026](2026-11-26-Dedicated-iVOX.html) | Dedicated-iVOX <br> LN24–Het Laatste Nieuws and VTM | 12 | 9–13 | 9–14 | 9–14 | 9–15 |
 | [8–15 September 2026](2026-09-15-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 11 | 9–13 | 9–13 | 9–14 | 9–14 |
 | [1–9 June 2026](2026-06-09-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 12 | 9–13 | 9–14 | 9–14 | 9–14 |
@@ -69,14 +75,17 @@ The following table shows the probability mass function per seat for the [poll a
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 8 | 0.1% | 100% |  |
-| 9 | 18% | 99.9% |  |
-| 10 | 15% | 82% |  |
-| 11 | 13% | 67% |  |
-| 12 | 16% | 54% | Median |
-| 13 | 33% | 38% | Last Result |
-| 14 | 4% | 5% |  |
-| 15 | 0.7% | 0.8% |  |
-| 16 | 0.1% | 0.1% |  |
-| 17 | 0% | 0% |  |
+| 9 | 6% | 99.9% |  |
+| 10 | 8% | 94% |  |
+| 11 | 6% | 86% |  |
+| 12 | 8% | 80% |  |
+| 13 | 25% | 72% | Last Result, Median |
+| 14 | 15% | 47% |  |
+| 15 | 18% | 32% |  |
+| 16 | 7% | 14% |  |
+| 17 | 7% | 7% |  |
+| 18 | 0.3% | 0.4% |  |
+| 19 | 0.1% | 0.1% |  |
+| 20 | 0% | 0% |  |
 
 
