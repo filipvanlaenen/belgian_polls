@@ -36,7 +36,7 @@ The following table shows the probability mass function per percentage block of 
 | 7.5–8.5% | 8% | 100% | Last Result |
 | 8.5–9.5% | 100% | 92% | Median |
 | 9.5–10.5% | 100% | 0% |  |
-| 10.5–11.5% | 88% | 0% |  |
+| 10.5–11.5% | 87% | 0% |  |
 | 11.5–12.5% | 0.8% | 0% |  |
 
 

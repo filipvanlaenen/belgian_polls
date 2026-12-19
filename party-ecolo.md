@@ -33,8 +33,8 @@ The following table shows the probability mass function per percentage block of 
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
 | 0.5–1.5% | 0% | 100% |  |
-| 1.5–2.5% | 73% | 100% |  |
-| 2.5–3.5% | 100% | 27% | Last Result, Median |
+| 1.5–2.5% | 76% | 100% | Median |
+| 2.5–3.5% | 100% | 24% | Last Result |
 | 3.5–4.5% | 100% | 0% |  |
 | 4.5–5.5% | 0.2% | 0% |  |
 
@@ -72,9 +72,9 @@ The following table shows the probability mass function per seat for the [poll a
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 1 | 0.1% | 100% |  |
-| 2 | 21% | 99.9% |  |
-| 3 | 39% | 79% | Last Result, Median |
-| 4 | 20% | 40% |  |
+| 2 | 19% | 99.9% |  |
+| 3 | 40% | 81% | Last Result, Median |
+| 4 | 21% | 41% |  |
 | 5 | 8% | 20% |  |
 | 6 | 8% | 12% |  |
 | 7 | 3% | 4% |  |
