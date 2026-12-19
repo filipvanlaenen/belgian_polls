@@ -85,11 +85,11 @@ Only polls for which at least the sample size has been published are included in
 | 13.5–14.5% | 0% | 100% | Last Result |
 | 14.5–15.5% | 1.5% | 100% |  |
 | 15.5–16.5% | 25% | 98.5% |  |
-| 16.5–17.5% | 100% | 73% | Median |
+| 16.5–17.5% | 100% | 74% | Median |
 | 17.5–18.5% | 100% | 0% |  |
 | 18.5–19.5% | 100% | 0% |  |
-| 19.5–20.5% | 96% | 0% |  |
-| 20.5–21.5% | 16% | 0% |  |
+| 19.5–20.5% | 97% | 0% |  |
+| 20.5–21.5% | 17% | 0% |  |
 | 21.5–22.5% | 1.1% | 0% |  |
 
 ### Mouvement Réformateur
@@ -103,7 +103,7 @@ Only polls for which at least the sample size has been published are included in
 | 5.5–6.5% | 100% | 99.5% | Median |
 | 6.5–7.5% | 100% | 0% |  |
 | 7.5–8.5% | 100% | 0% |  |
-| 8.5–9.5% | 14% | 0% |  |
+| 8.5–9.5% | 15% | 0% |  |
 | 9.5–10.5% | 0% | 0% | Last Result |
 
 ### Vooruit
@@ -131,7 +131,7 @@ Only polls for which at least the sample size has been published are included in
 | 7.5–8.5% | 8% | 100% | Last Result |
 | 8.5–9.5% | 100% | 92% | Median |
 | 9.5–10.5% | 100% | 0% |  |
-| 10.5–11.5% | 88% | 0% |  |
+| 10.5–11.5% | 87% | 0% |  |
 | 11.5–12.5% | 0.8% | 0% |  |
 
 ### Christen-Democratisch en Vlaams
@@ -199,7 +199,7 @@ Only polls for which at least the sample size has been published are included in
 | 7.5–8.5% | 100% | 0% |  |
 | 8.5–9.5% | 100% | 0% |  |
 | 9.5–10.5% | 100% | 0% |  |
-| 10.5–11.5% | 0.7% | 0% |  |
+| 10.5–11.5% | 0.8% | 0% |  |
 
 ### Groen
 
@@ -221,8 +221,8 @@ Only polls for which at least the sample size has been published are included in
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
 | 0.5–1.5% | 0% | 100% |  |
-| 1.5–2.5% | 73% | 100% |  |
-| 2.5–3.5% | 100% | 27% | Last Result, Median |
+| 1.5–2.5% | 76% | 100% | Median |
+| 2.5–3.5% | 100% | 24% | Last Result |
 | 3.5–4.5% | 100% | 0% |  |
 | 4.5–5.5% | 0.2% | 0% |  |
 
@@ -275,7 +275,7 @@ Only polls for which at least the sample size has been published are included in
 | <a href="#les-engagés">Les Engagés</a> | 14 | 11 | 9–11 |8–12 | 7–12 | 7–14 |
 | <a href="#anders">Anders</a> | 7 | 2 | 0–4 |0–4 | 0–4 | 0–6 |
 | <a href="#partij-van-de-arbeid-van-belgië">Partij van de Arbeid van België</a> | 7 | 7 | 5–11 |4–11 | 4–11 | 1–11 |
-| <a href="#parti-du-travail-de-belgique">Parti du Travail de Belgique</a> | 8 | 16 | 13–18 |12–19 | 12–19 | 11–20 |
+| <a href="#parti-du-travail-de-belgique">Parti du Travail de Belgique</a> | 8 | 16 | 13–18 |12–19 | 12–19 | 11–19 |
 | <a href="#groen">Groen</a> | 6 | 4 | 3–6 |2–6 | 1–6 | 1–6 |
 | <a href="#ecolo">Ecolo</a> | 3 | 3 | 2–6 |2–6 | 2–7 | 2–8 |
 | <a href="#défi">DéFI</a> | 1 | 1 | 0–1 |0–1 | 0–1 | 0–1 |
@@ -291,14 +291,14 @@ Only polls for which at least the sample size has been published are included in
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 17 | 2% | 100% |  |
-| 18 | 6% | 98% |  |
-| 19 | 10% | 93% |  |
-| 20 | 16% | 83% |  |
-| 21 | 28% | 67% | Median |
+| 18 | 5% | 98% |  |
+| 19 | 9% | 93% |  |
+| 20 | 16% | 84% |  |
+| 21 | 27% | 68% | Median |
 | 22 | 18% | 40% |  |
 | 23 | 10% | 22% |  |
 | 24 | 10% | 12% | Last Result |
-| 25 | 1.4% | 2% |  |
+| 25 | 2% | 2% |  |
 | 26 | 0.1% | 0.1% |  |
 | 27 | 0% | 0% |  |
 
@@ -339,10 +339,10 @@ Only polls for which at least the sample size has been published are included in
 | 10 | 0.6% | 100% |  |
 | 11 | 2% | 99.4% |  |
 | 12 | 11% | 97% |  |
-| 13 | 32% | 86% |  |
+| 13 | 33% | 86% |  |
 | 14 | 30% | 54% | Median |
 | 15 | 12% | 23% |  |
-| 16 | 8% | 12% |  |
+| 16 | 8% | 11% |  |
 | 17 | 3% | 3% |  |
 | 18 | 0.3% | 0.3% |  |
 | 19 | 0% | 0% |  |
@@ -415,10 +415,10 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 6 | 0.4% | 100% |  |
-| 7 | 4% | 99.6% |  |
+| 6 | 0.5% | 100% |  |
+| 7 | 4% | 99.5% |  |
 | 8 | 5% | 96% |  |
-| 9 | 16% | 91% |  |
+| 9 | 16% | 90% |  |
 | 10 | 15% | 75% |  |
 | 11 | 53% | 60% | Median |
 | 12 | 5% | 7% |  |
@@ -486,8 +486,8 @@ Only polls for which at least the sample size has been published are included in
 | 15 | 12% | 65% |  |
 | 16 | 12% | 53% | Median |
 | 17 | 18% | 41% |  |
-| 18 | 16% | 23% |  |
-| 19 | 6% | 7% |  |
+| 18 | 16% | 22% |  |
+| 19 | 6% | 6% |  |
 | 20 | 0.5% | 0.5% |  |
 | 21 | 0% | 0% |  |
 
@@ -517,9 +517,9 @@ Only polls for which at least the sample size has been published are included in
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 1 | 0.1% | 100% |  |
-| 2 | 21% | 99.9% |  |
-| 3 | 39% | 79% | Last Result, Median |
-| 4 | 20% | 40% |  |
+| 2 | 19% | 99.9% |  |
+| 3 | 40% | 81% | Last Result, Median |
+| 4 | 21% | 41% |  |
 | 5 | 8% | 20% |  |
 | 6 | 8% | 12% |  |
 | 7 | 3% | 4% |  |
@@ -534,8 +534,8 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 22% | 100% |  |
-| 1 | 78% | 78% | Last Result, Median |
+| 0 | 26% | 100% |  |
+| 1 | 74% | 74% | Last Result, Median |
 | 2 | 0.1% | 0.1% |  |
 | 3 | 0% | 0% |  |
 
@@ -572,21 +572,21 @@ Only polls for which at least the sample size has been published are included in
 | Coalition | Last Result | Median | Majority? | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:---------:|:-----------:|:------:|:---------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | Vooruit – Parti Socialiste – Christen-Democratisch en Vlaams – Les Engagés – Partij van de Arbeid van België – Parti du Travail de Belgique – Groen – Ecolo | 78 | 84 | 99.9% | 81–87 | 80–87 | 79–88 | 77–90 |
-| Mouvement Réformateur – Vooruit – Parti Socialiste – Christen-Democratisch en Vlaams – Les Engagés – Anders – Groen – Ecolo | 90 | 77 | 68% | 74–80 | 73–80 | 72–81 | 71–82 |
-| Nieuw-Vlaamse Alliantie – Vooruit – Parti Socialiste – Christen-Democratisch en Vlaams – Les Engagés | 78 | 75 | 38% | 71–78 | 70–79 | 70–80 | 68–81 |
+| Mouvement Réformateur – Vooruit – Parti Socialiste – Christen-Democratisch en Vlaams – Les Engagés – Anders – Groen – Ecolo | 90 | 77 | 69% | 74–80 | 73–80 | 72–81 | 71–82 |
+| Nieuw-Vlaamse Alliantie – Vooruit – Parti Socialiste – Christen-Democratisch en Vlaams – Les Engagés | 78 | 75 | 39% | 71–78 | 70–79 | 70–80 | 68–81 |
 | Nieuw-Vlaamse Alliantie – Mouvement Réformateur – Vooruit – Christen-Democratisch en Vlaams – Les Engagés | 82 | 70 | 2% | 66–73 | 65–74 | 64–75 | 62–77 |
 | Mouvement Réformateur – Vooruit – Parti Socialiste – Christen-Democratisch en Vlaams – Les Engagés – Anders | 81 | 69 | 0.3% | 66–72 | 65–73 | 65–74 | 63–75 |
 | Nieuw-Vlaamse Alliantie – Mouvement Réformateur – Vooruit – Parti Socialiste – Anders | 80 | 69 | 0.5% | 66–72 | 65–73 | 64–74 | 62–75 |
-| Mouvement Réformateur – Vooruit – Parti Socialiste – Christen-Democratisch en Vlaams – Anders – Groen – Ecolo | 76 | 66 | 0% | 63–69 | 62–70 | 62–71 | 60–72 |
+| Mouvement Réformateur – Vooruit – Parti Socialiste – Christen-Democratisch en Vlaams – Anders – Groen – Ecolo | 76 | 66 | 0% | 63–69 | 62–70 | 62–71 | 60–73 |
 | Vooruit – Parti Socialiste – Partij van de Arbeid van België – Parti du Travail de Belgique – Groen – Ecolo | 53 | 62 | 0% | 59–65 | 58–66 | 57–67 | 56–68 |
 | Vooruit – Parti Socialiste – Christen-Democratisch en Vlaams – Les Engagés – Groen – Ecolo | 63 | 61 | 0% | 58–64 | 57–65 | 56–66 | 54–67 |
 | Nieuw-Vlaamse Alliantie – Mouvement Réformateur – Christen-Democratisch en Vlaams – Les Engagés – Anders | 76 | 58 | 0% | 55–62 | 54–63 | 53–63 | 52–65 |
 | Mouvement Réformateur – Parti Socialiste – Christen-Democratisch en Vlaams – Les Engagés – Anders | 68 | 56 | 0% | 52–59 | 52–60 | 51–61 | 50–62 |
 | Mouvement Réformateur – Vooruit – Parti Socialiste – Anders – Groen – Ecolo | 65 | 55 | 0% | 52–58 | 51–59 | 51–60 | 49–61 |
-| Vooruit – Parti Socialiste – Christen-Democratisch en Vlaams – Les Engagés | 54 | 54 | 0% | 51–57 | 50–57 | 49–58 | 48–59 |
-| Nieuw-Vlaamse Alliantie – Mouvement Réformateur – Christen-Democratisch en Vlaams – Anders | 62 | 48 | 0% | 45–51 | 44–52 | 43–53 | 42–54 |
+| Vooruit – Parti Socialiste – Christen-Democratisch en Vlaams – Les Engagés | 54 | 54 | 0% | 50–57 | 50–57 | 49–58 | 48–59 |
+| Nieuw-Vlaamse Alliantie – Mouvement Réformateur – Christen-Democratisch en Vlaams – Anders | 62 | 48 | 0% | 45–51 | 44–52 | 44–53 | 42–54 |
 | Mouvement Réformateur – Vooruit – Parti Socialiste – Anders | 56 | 48 | 0% | 45–51 | 44–51 | 44–52 | 42–53 |
-| Mouvement Réformateur – Christen-Democratisch en Vlaams – Les Engagés – Anders – Groen – Ecolo | 61 | 45 | 0% | 41–48 | 40–49 | 39–49 | 38–51 |
+| Mouvement Réformateur – Christen-Democratisch en Vlaams – Les Engagés – Anders – Groen – Ecolo | 61 | 45 | 0% | 41–48 | 40–49 | 40–49 | 38–51 |
 | Mouvement Réformateur – Christen-Democratisch en Vlaams – Les Engagés – Anders | 52 | 37 | 0% | 34–40 | 33–41 | 33–42 | 32–43 |
 
 ### Vooruit – Parti Socialiste – Christen-Democratisch en Vlaams – Les Engagés – Partij van de Arbeid van België – Parti du Travail de Belgique – Groen – Ecolo
@@ -626,10 +626,10 @@ Only polls for which at least the sample size has been published are included in
 | 72 | 2% | 98.8% |  |
 | 73 | 5% | 97% |  |
 | 74 | 9% | 92% |  |
-| 75 | 14% | 82% |  |
-| 76 | 17% | 68% | Majority |
-| 77 | 17% | 51% | Median |
-| 78 | 14% | 34% |  |
+| 75 | 14% | 83% |  |
+| 76 | 17% | 69% | Majority |
+| 77 | 17% | 52% | Median |
+| 78 | 14% | 35% |  |
 | 79 | 10% | 20% |  |
 | 80 | 6% | 10% |  |
 | 81 | 3% | 4% |  |
@@ -652,19 +652,19 @@ Only polls for which at least the sample size has been published are included in
 | 66 | 0% | 100% |  |
 | 67 | 0.2% | 99.9% |  |
 | 68 | 0.5% | 99.8% |  |
-| 69 | 1.5% | 99.3% |  |
+| 69 | 1.4% | 99.3% |  |
 | 70 | 3% | 98% |  |
 | 71 | 6% | 95% |  |
 | 72 | 9% | 89% |  |
-| 73 | 13% | 80% |  |
-| 74 | 15% | 67% |  |
+| 73 | 12% | 80% |  |
+| 74 | 15% | 68% |  |
 | 75 | 15% | 53% | Median |
-| 76 | 13% | 38% | Majority |
+| 76 | 13% | 39% | Majority |
 | 77 | 11% | 25% |  |
-| 78 | 7% | 14% | Last Result |
+| 78 | 7% | 15% | Last Result |
 | 79 | 4% | 7% |  |
 | 80 | 2% | 3% |  |
-| 81 | 0.7% | 0.9% |  |
+| 81 | 0.7% | 1.0% |  |
 | 82 | 0.2% | 0.2% |  |
 | 83 | 0% | 0.1% |  |
 | 84 | 0% | 0% |  |
@@ -684,15 +684,15 @@ Only polls for which at least the sample size has been published are included in
 | 66 | 6% | 92% |  |
 | 67 | 9% | 86% |  |
 | 68 | 11% | 77% |  |
-| 69 | 12% | 65% |  |
+| 69 | 12% | 66% |  |
 | 70 | 13% | 53% | Median |
-| 71 | 12% | 40% |  |
+| 71 | 12% | 41% |  |
 | 72 | 11% | 28% |  |
 | 73 | 8% | 18% |  |
 | 74 | 5% | 10% |  |
-| 75 | 3% | 4% |  |
+| 75 | 3% | 5% |  |
 | 76 | 1.2% | 2% | Majority |
-| 77 | 0.4% | 0.5% |  |
+| 77 | 0.4% | 0.6% |  |
 | 78 | 0.1% | 0.1% |  |
 | 79 | 0% | 0% |  |
 | 80 | 0% | 0% |  |
@@ -709,16 +709,16 @@ Only polls for which at least the sample size has been published are included in
 | 63 | 0.4% | 99.9% |  |
 | 64 | 1.3% | 99.5% |  |
 | 65 | 3% | 98% |  |
-| 66 | 6% | 95% |  |
+| 66 | 7% | 95% |  |
 | 67 | 11% | 88% |  |
-| 68 | 15% | 78% |  |
-| 69 | 17% | 63% |  |
+| 68 | 15% | 77% |  |
+| 69 | 17% | 62% |  |
 | 70 | 16% | 45% | Median |
 | 71 | 13% | 29% |  |
 | 72 | 8% | 16% |  |
 | 73 | 5% | 8% |  |
 | 74 | 2% | 3% |  |
-| 75 | 0.8% | 1.0% |  |
+| 75 | 0.7% | 1.0% |  |
 | 76 | 0.2% | 0.3% | Majority |
 | 77 | 0% | 0.1% |  |
 | 78 | 0% | 0% |  |
@@ -739,15 +739,15 @@ Only polls for which at least the sample size has been published are included in
 | 65 | 4% | 96% |  |
 | 66 | 8% | 92% |  |
 | 67 | 12% | 84% |  |
-| 68 | 15% | 72% |  |
-| 69 | 16% | 57% | Median |
-| 70 | 14% | 41% |  |
+| 68 | 15% | 73% |  |
+| 69 | 16% | 58% | Median |
+| 70 | 14% | 42% |  |
 | 71 | 11% | 27% |  |
 | 72 | 8% | 16% |  |
-| 73 | 4% | 8% |  |
+| 73 | 5% | 8% |  |
 | 74 | 2% | 4% |  |
 | 75 | 1.0% | 1.5% |  |
-| 76 | 0.3% | 0.5% | Majority |
+| 76 | 0.4% | 0.5% | Majority |
 | 77 | 0.1% | 0.1% |  |
 | 78 | 0% | 0% |  |
 | 79 | 0% | 0% |  |
@@ -762,18 +762,18 @@ Only polls for which at least the sample size has been published are included in
 | 58 | 0.1% | 100% |  |
 | 59 | 0.2% | 99.9% |  |
 | 60 | 0.6% | 99.7% |  |
-| 61 | 1.5% | 99.1% |  |
+| 61 | 1.5% | 99.2% |  |
 | 62 | 3% | 98% |  |
 | 63 | 6% | 94% |  |
 | 64 | 10% | 88% |  |
-| 65 | 15% | 78% |  |
+| 65 | 14% | 78% |  |
 | 66 | 17% | 63% | Median |
-| 67 | 16% | 46% |  |
-| 68 | 13% | 30% |  |
+| 67 | 16% | 47% |  |
+| 68 | 13% | 31% |  |
 | 69 | 9% | 18% |  |
 | 70 | 5% | 9% |  |
 | 71 | 2% | 4% |  |
-| 72 | 1.0% | 1.5% |  |
+| 72 | 1.0% | 2% |  |
 | 73 | 0.4% | 0.5% |  |
 | 74 | 0.1% | 0.1% |  |
 | 75 | 0% | 0% |  |
@@ -798,7 +798,7 @@ Only polls for which at least the sample size has been published are included in
 | 63 | 17% | 47% |  |
 | 64 | 14% | 30% |  |
 | 65 | 9% | 16% |  |
-| 66 | 4% | 7% |  |
+| 66 | 5% | 7% |  |
 | 67 | 2% | 3% |  |
 | 68 | 0.7% | 1.0% |  |
 | 69 | 0.2% | 0.3% |  |
@@ -820,8 +820,8 @@ Only polls for which at least the sample size has been published are included in
 | 59 | 12% | 83% |  |
 | 60 | 14% | 72% |  |
 | 61 | 16% | 57% | Median |
-| 62 | 15% | 41% |  |
-| 63 | 12% | 26% | Last Result |
+| 62 | 15% | 42% |  |
+| 63 | 12% | 27% | Last Result |
 | 64 | 8% | 15% |  |
 | 65 | 4% | 7% |  |
 | 66 | 2% | 3% |  |
@@ -836,12 +836,12 @@ Only polls for which at least the sample size has been published are included in
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 51 | 0.2% | 100% |  |
-| 52 | 0.7% | 99.8% |  |
-| 53 | 2% | 99.1% |  |
+| 52 | 0.6% | 99.8% |  |
+| 53 | 2% | 99.2% |  |
 | 54 | 4% | 97% |  |
 | 55 | 7% | 93% |  |
-| 56 | 11% | 86% |  |
-| 57 | 14% | 75% |  |
+| 56 | 10% | 86% |  |
+| 57 | 14% | 76% |  |
 | 58 | 15% | 62% |  |
 | 59 | 14% | 47% | Median |
 | 60 | 12% | 32% |  |
@@ -870,11 +870,11 @@ Only polls for which at least the sample size has been published are included in
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 49 | 0.2% | 100% |  |
 | 50 | 1.1% | 99.8% |  |
-| 51 | 3% | 98.8% |  |
-| 52 | 6% | 96% |  |
-| 53 | 9% | 90% |  |
-| 54 | 12% | 81% |  |
-| 55 | 14% | 69% |  |
+| 51 | 3% | 98.7% |  |
+| 52 | 6% | 95% |  |
+| 53 | 9% | 89% |  |
+| 54 | 12% | 80% |  |
+| 55 | 13% | 68% |  |
 | 56 | 14% | 55% |  |
 | 57 | 13% | 41% | Median |
 | 58 | 11% | 28% |  |
@@ -903,12 +903,12 @@ Only polls for which at least the sample size has been published are included in
 | 53 | 11% | 88% |  |
 | 54 | 15% | 77% |  |
 | 55 | 17% | 62% | Median |
-| 56 | 16% | 44% |  |
+| 56 | 17% | 45% |  |
 | 57 | 13% | 28% |  |
 | 58 | 8% | 15% |  |
 | 59 | 4% | 7% |  |
 | 60 | 2% | 3% |  |
-| 61 | 0.7% | 1.0% |  |
+| 61 | 0.7% | 1.1% |  |
 | 62 | 0.2% | 0.3% |  |
 | 63 | 0.1% | 0.1% |  |
 | 64 | 0% | 0% |  |
@@ -926,14 +926,14 @@ Only polls for which at least the sample size has been published are included in
 | 49 | 3% | 98.5% |  |
 | 50 | 6% | 96% |  |
 | 51 | 9% | 90% |  |
-| 52 | 13% | 81% |  |
-| 53 | 17% | 68% |  |
+| 52 | 14% | 81% |  |
+| 53 | 17% | 67% |  |
 | 54 | 16% | 50% | Last Result, Median |
 | 55 | 14% | 34% |  |
 | 56 | 10% | 20% |  |
 | 57 | 6% | 10% |  |
 | 58 | 3% | 4% |  |
-| 59 | 1.1% | 1.5% |  |
+| 59 | 1.0% | 1.4% |  |
 | 60 | 0.3% | 0.4% |  |
 | 61 | 0.1% | 0.1% |  |
 | 62 | 0% | 0% |  |
@@ -945,20 +945,20 @@ Only polls for which at least the sample size has been published are included in
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 41 | 0.1% | 100% |  |
-| 42 | 0.5% | 99.8% |  |
+| 42 | 0.5% | 99.9% |  |
 | 43 | 2% | 99.3% |  |
-| 44 | 5% | 97% |  |
+| 44 | 5% | 98% |  |
 | 45 | 8% | 93% |  |
 | 46 | 12% | 85% |  |
-| 47 | 16% | 73% |  |
-| 48 | 16% | 57% | Median |
+| 47 | 15% | 73% |  |
+| 48 | 16% | 58% | Median |
 | 49 | 15% | 41% |  |
-| 50 | 11% | 26% |  |
+| 50 | 12% | 27% |  |
 | 51 | 8% | 15% |  |
 | 52 | 4% | 7% |  |
 | 53 | 2% | 3% |  |
-| 54 | 0.8% | 1.1% |  |
-| 55 | 0.3% | 0.3% |  |
+| 54 | 0.8% | 1.2% |  |
+| 55 | 0.3% | 0.4% |  |
 | 56 | 0.1% | 0.1% |  |
 | 57 | 0% | 0% |  |
 | 58 | 0% | 0% |  |
@@ -980,7 +980,7 @@ Only polls for which at least the sample size has been published are included in
 | 45 | 8% | 94% |  |
 | 46 | 13% | 86% |  |
 | 47 | 17% | 73% |  |
-| 48 | 18% | 56% | Median |
+| 48 | 18% | 55% | Median |
 | 49 | 16% | 38% |  |
 | 50 | 11% | 22% |  |
 | 51 | 6% | 11% |  |
@@ -998,8 +998,8 @@ Only polls for which at least the sample size has been published are included in
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 37 | 0.1% | 100% |  |
 | 38 | 0.6% | 99.8% |  |
-| 39 | 2% | 99.2% |  |
-| 40 | 4% | 97% |  |
+| 39 | 2% | 99.3% |  |
+| 40 | 4% | 98% |  |
 | 41 | 6% | 94% |  |
 | 42 | 9% | 87% |  |
 | 43 | 13% | 78% |  |
@@ -1028,14 +1028,14 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 30 | 0% | 100% |  |
+| 30 | 0.1% | 100% |  |
 | 31 | 0.3% | 99.9% |  |
-| 32 | 1.4% | 99.6% |  |
+| 32 | 2% | 99.6% |  |
 | 33 | 4% | 98% |  |
-| 34 | 7% | 94% |  |
+| 34 | 8% | 94% |  |
 | 35 | 11% | 87% |  |
-| 36 | 15% | 76% |  |
-| 37 | 17% | 61% |  |
+| 36 | 15% | 75% |  |
+| 37 | 17% | 60% |  |
 | 38 | 16% | 44% | Median |
 | 39 | 13% | 28% |  |
 | 40 | 8% | 15% |  |
